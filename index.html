@@ -34,14 +34,17 @@
   // Apply the saved theme before paint; default is light.
   try {
     var t = localStorage.getItem('vi-theme');
+    var q = new URLSearchParams(location.search).get('theme');
+    if (q === 'dark' || q === 'light') t = q;
     if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
     document.documentElement.classList.add('js');
-  } catch (e) {}
+  } catch (e) {
+    document.documentElement.classList.add('js');
+  }
 </script>
 
 <style>
 @font-face{font-family:"Inter";src:url("/assets/fonts/inter-latin.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-latin.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-italic-latin.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
 
 :root{
@@ -235,26 +238,35 @@ footer{position:relative;z-index:1;margin-top:clamp(56px,7vw,84px);padding:26px 
 
 /* ---------- print ---------- */
 @media print{
-  @page{size:A4;margin:13mm 13mm 12mm}
-  body{background:#fff!important;color:#000!important;font-size:10.5pt;line-height:1.45}
+  @page{size:A4;margin:12mm 13mm 11mm}
+  body{background:#fff!important;color:#000!important;font-size:10pt;line-height:1.42}
   body::before,.topbar,.jump,.reset,.copy,.foot .url,.icon-btn,.text-btn,.pill{display:none!important}
   .wrap{width:100%;max-width:none}
-  .hero{padding:0 0 10mm}
-  h1{font-size:26pt;line-height:1.02}
-  .lede{font-size:10.5pt;margin-top:5mm}
-  .hero-note{font-size:9pt;margin-top:4mm}
-  .request{break-inside:avoid;page-break-inside:avoid;padding:5mm 0 6mm;border-color:#ddd}
-  .request h2{font-size:15pt;max-width:none}
-  .req-lead{font-size:10pt;margin-top:3mm}
-  .puk{box-shadow:none;background:#fafafa;border-color:#ddd;padding:4mm;margin-top:4mm}
-  .puk-digits{font-size:17pt}
-  .detail{gap:8mm;margin-top:4mm}
-  .detail p,.needs li{font-size:9.5pt}
-  .after{box-shadow:none;border-color:#ddd;padding:5mm;break-inside:avoid}
-  .check{padding:2.4mm 0}
-  .check .txt{font-size:9.5pt}
-  footer{margin-top:6mm;padding:4mm 0 0}
-  .store{margin-top:5mm}
+  .hero{padding:0 0 6mm}
+  h1{font-size:25pt;line-height:1.02}
+  h1 em{font-size:27pt}
+  .lede{font-size:10pt;margin-top:4mm;max-width:none}
+  .hero-note{font-size:8.5pt;margin-top:3mm;gap:4mm 8mm}
+  .request{break-inside:auto;padding:5mm 0 6mm;border-color:#ddd}
+  .req-head{break-after:avoid;page-break-after:avoid}
+  .req-lead{break-after:avoid;page-break-after:avoid}
+  .request h2{font-size:14.5pt;max-width:none;line-height:1.12}
+  .req-num{font-size:1.6rem;padding-top:0}
+  .req-lead{font-size:9.5pt;margin-top:2.5mm;max-width:none}
+  .puk{box-shadow:none;background:#fafafa;border-color:#ddd;padding:3mm 4mm;margin-top:3mm;break-inside:avoid}
+  .puk-digits{font-size:16pt}
+  .puk-label,.puk-note{font-size:8.5pt}
+  .detail{grid-template-columns:1fr 1.15fr!important;gap:7mm;margin-top:4mm;break-inside:avoid}
+  .detail h3{font-size:8.5pt;margin-bottom:2mm}
+  .detail p,.needs li{font-size:9pt;line-height:1.45}
+  .needs ul{gap:1.6mm}
+  .after{box-shadow:none;border-color:#ddd;padding:5mm;margin-top:5mm;break-inside:avoid}
+  .after h2{font-size:13pt}
+  .after .sub{font-size:8.5pt;margin-bottom:3mm}
+  .check{padding:2.2mm 0}
+  .check .txt{font-size:9pt}
+  footer{margin-top:5mm;padding:3mm 0 0}
+  .store{margin-top:4mm;gap:6mm}
   .reveal{opacity:1!important;transform:none!important}
   a{text-decoration:none}
 }
