@@ -1,622 +1,280 @@
 <!doctype html>
-<html lang="en-IN" data-theme="light">
+<html lang="en-IN" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Vi SIM — five things I need from Vi today</title>
-<meta name="description" content="A customer request sheet for a Vi store visit: verify the PUK, remove the SIM and PUK lock permanently, check the SIM for issues, transfer ownership, and set up data borrowing from a family member.">
+<title>Vi SIM: five things to sort at the store</title>
+<meta name="description" content="PUK check, permanent lock removal, SIM health check, ownership transfer, family data borrowing. One page for a Vi store visit." id="description">
 <link rel="canonical" href="https://viissue.aicorelab.in/">
-<meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0c0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" id="theme-color">
 <meta name="color-scheme" content="light dark">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Vi Issue Sheet">
-<meta property="og:title" content="Vi SIM — five things I need from Vi today">
-<meta property="og:description" content="Verify the PUK, remove the SIM lock permanently, check the SIM for issues, transfer ownership, and set up family data borrowing. Everything written down, ready for the store.">
+<meta property="og:site_name" content="Vi SIM request sheet">
+<meta property="og:title" content="Vi SIM: five things to sort at the store" id="og-title">
+<meta property="og:description" content="PUK check, permanent lock removal, SIM health check, ownership transfer, family data borrowing. One page for a Vi store visit." id="og-description">
 <meta property="og:url" content="https://viissue.aicorelab.in/">
+<meta property="og:locale" content="en_IN">
 <meta property="og:image" content="https://viissue.aicorelab.in/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Vi SIM request sheet — five things I need from Vi today">
+<meta property="og:image:alt" content="Five things I need from Vi today.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Vi SIM — five things I need from Vi today">
-<meta name="twitter:description" content="Verify the PUK, remove the SIM lock permanently, check the SIM, transfer ownership, and set up family data borrowing.">
+<meta name="twitter:title" content="Vi SIM: five things to sort at the store" id="tw-title">
+<meta name="twitter:description" content="PUK check, permanent lock removal, SIM health check, ownership transfer, family data borrowing. One page for a Vi store visit." id="tw-description">
 <meta name="twitter:image" content="https://viissue.aicorelab.in/og-card.png">
-<meta name="twitter:image:alt" content="Vi SIM request sheet">
+<meta name="twitter:image:alt" content="Five things I need from Vi today.">
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon.svg">
-<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 
 <script>
-  // Apply the saved theme before paint; default is light.
-  try {
-    var t = localStorage.getItem('vi-theme');
-    var q = new URLSearchParams(location.search).get('theme');
-    if (q === 'dark' || q === 'light') t = q;
-    if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-    document.documentElement.classList.add('js');
-  } catch (e) {
-    document.documentElement.classList.add('js');
-  }
+  // Theme and language before first paint. Light is the default.
+  (function () {
+    try {
+      var q = new URLSearchParams(location.search);
+      var theme = q.get('theme') || localStorage.getItem('vi-theme');
+      if (theme === 'dark') document.documentElement.classList.add('dark');
+      var lang = q.get('lang') || localStorage.getItem('vi-lang');
+      lang = lang === 'mr' ? 'mr' : 'en';
+      document.documentElement.lang = lang === 'mr' ? 'mr' : 'en-IN';
+      document.documentElement.setAttribute('data-lang', lang);
+    } catch (e) {}
+  })();
 </script>
-
-<style>
-@font-face{font-family:"Inter";src:url("/assets/fonts/inter-latin.woff2") format("woff2");font-weight:400 800;font-style:normal;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url("/assets/fonts/instrument-serif-italic-latin.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-
-:root{
-  --bg:#fafaf9;
-  --surface:#ffffff;
-  --surface-2:#f4f3f1;
-  --ink:#15171a;
-  --ink-soft:#3f444c;
-  --muted:#6a7079;
-  --faint:#9aa0a8;
-  --line:rgba(21,23,26,.11);
-  --line-strong:rgba(21,23,26,.18);
-  --accent:#d8233a;
-  --accent-ink:#b4162c;
-  --accent-soft:rgba(216,35,58,.07);
-  --shadow:0 1px 2px rgba(21,23,26,.04),0 10px 30px -18px rgba(21,23,26,.25);
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --serif:"Instrument Serif",ui-serif,Georgia,"Times New Roman",serif;
-  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
-  --ease:cubic-bezier(.2,.7,.2,1);
-  --maxw:1040px;
-}
-[data-theme="dark"]{
-  --bg:#0b0c0e;
-  --surface:#121418;
-  --surface-2:#191c21;
-  --ink:#f1f2f4;
-  --ink-soft:#cfd3d9;
-  --muted:#9aa1ab;
-  --faint:#6d747e;
-  --line:rgba(255,255,255,.10);
-  --line-strong:rgba(255,255,255,.19);
-  --accent:#ff5c6c;
-  --accent-ink:#ff8590;
-  --accent-soft:rgba(255,92,108,.10);
-  --shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -24px rgba(0,0,0,.8);
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{
-  margin:0;background:var(--bg);color:var(--ink);
-  font-family:var(--sans);font-size:17px;line-height:1.65;
-  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-  font-optical-sizing:auto;
-  transition:background-color .35s var(--ease),color .35s var(--ease);
-}
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background:
-    radial-gradient(900px 480px at 12% -8%, var(--accent-soft), transparent 70%),
-    radial-gradient(720px 420px at 92% 2%, rgba(120,130,150,.07), transparent 70%);
-  opacity:.9;transition:opacity .35s var(--ease);
-}
-::selection{background:var(--accent);color:#fff}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-button{font:inherit;color:inherit;cursor:pointer}
-
-.wrap{width:min(var(--maxw),calc(100% - 40px));margin-inline:auto}
-@media (max-width:560px){.wrap{width:calc(100% - 32px)}}
-
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.7rem 1rem;border-radius:0 0 10px 0;z-index:50}
-.skip:focus{left:0}
-
-/* ---------- top bar ---------- */
-.topbar{position:sticky;top:0;z-index:20;border-bottom:1px solid transparent;transition:border-color .3s var(--ease),background-color .3s var(--ease),backdrop-filter .3s}
-.topbar.is-stuck{border-bottom-color:var(--line);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px)}
-.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:500;letter-spacing:.01em;color:var(--muted)}
-.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;font-size:13px;letter-spacing:-.02em}
-.brand-sep{color:var(--faint)}
-.brand strong{color:var(--ink);font-weight:600}
-.actions{display:flex;align-items:center;gap:6px}
-.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 11px 5px 9px;font-size:12px;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
-.pill .dot{width:6px;height:6px;border-radius:50%;background:#2ea36b;box-shadow:0 0 0 3px color-mix(in srgb,#2ea36b 16%,transparent)}
-@media (max-width:640px){.pill{display:none}}
-.icon-btn,.text-btn{border:1px solid var(--line);background:transparent;border-radius:10px;height:36px;display:inline-flex;align-items:center;justify-content:center;transition:background-color .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
-.icon-btn{width:36px}
-.text-btn{padding:0 13px;font-size:12.5px;font-weight:500;color:var(--muted);letter-spacing:.02em}
-.icon-btn:hover,.text-btn:hover{background:var(--surface);border-color:var(--line-strong);color:var(--ink)}
-.icon-btn:active,.text-btn:active{transform:scale(.96)}
-.icon-btn svg{width:17px;height:17px}
-
-/* ---------- hero ---------- */
-.hero{position:relative;z-index:1;padding:clamp(56px,9vw,104px) 0 clamp(36px,6vw,64px)}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;margin:0 0 26px;font-size:12px;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
-.eyebrow::before{content:"";width:22px;height:1px;background:var(--accent)}
-h1{margin:0;font-size:clamp(2.9rem,7.2vw,5.2rem);line-height:.98;letter-spacing:-.035em;font-weight:700;text-wrap:balance}
-h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.015em;color:var(--ink)}
-h1 .accent{color:var(--accent)}
-.lede{max-width:58ch;margin:clamp(24px,3.4vw,34px) 0 0;font-size:clamp(1.02rem,1.6vw,1.18rem);line-height:1.62;color:var(--ink-soft)}
-.hero-note{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:30px;color:var(--muted);font-size:13.5px}
-.hero-note span{display:inline-flex;align-items:center;gap:8px}
-.hero-note svg{width:15px;height:15px;color:var(--accent);flex:none}
-
-/* ---------- jump index ---------- */
-.jump{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:clamp(52px,7vw,84px);position:relative;z-index:1}
-.jump a{display:flex;flex-direction:column;gap:3px;padding:18px 16px 17px;border-right:1px solid var(--line);transition:background-color .22s var(--ease),color .22s var(--ease)}
-.jump a:last-child{border-right:0}
-.jump a:first-child{padding-left:0}
-.jump .n{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--accent);letter-spacing:.01em}
-.jump .t{font-size:12.5px;font-weight:500;color:var(--ink-soft);line-height:1.35;transition:color .2s var(--ease)}
-.jump a:hover .t,.jump a.active .t{color:var(--ink)}
-.jump a.active .n{color:var(--accent)}
-@media (max-width:760px){
-  .jump{grid-template-columns:repeat(2,1fr);border-bottom:0}
-  .jump a{border-bottom:1px solid var(--line);padding:14px 12px}
-  .jump a:first-child{padding-left:14px}
-  .jump a:nth-child(2n){border-right:0}
-  .jump a:last-child{grid-column:1/-1;border-right:0}
-}
-
-/* ---------- requests ---------- */
-.requests{position:relative;z-index:1}
-.request{padding:clamp(30px,4vw,46px) 0 clamp(40px,5vw,58px);border-top:1px solid var(--line);scroll-margin-top:92px}
-.request:first-child{border-top:0;padding-top:0}
-.req-head{display:grid;grid-template-columns:74px 1fr;align-items:start;gap:10px}
-.req-num{font-family:var(--serif);font-style:italic;font-size:clamp(2.2rem,4vw,3rem);line-height:1;color:var(--accent);letter-spacing:-.01em;padding-top:2px}
-.req-kicker{margin:2px 0 9px;font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
-.request h2{margin:0;font-size:clamp(1.62rem,3.4vw,2.3rem);line-height:1.14;letter-spacing:-.022em;font-weight:600;text-wrap:balance;max-width:24ch}
-.req-lead{margin:20px 0 0;max-width:66ch;font-size:1.02rem;line-height:1.66;color:var(--ink-soft)}
-.req-lead strong{color:var(--ink);font-weight:600}
-@media (max-width:640px){
-  .req-head{grid-template-columns:1fr;gap:4px}
-  .req-num{font-size:1.7rem;padding:0}
-}
-
-/* PUK block */
-.puk{margin:26px 0 2px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:clamp(18px,2.5vw,24px) clamp(18px,2.6vw,26px);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px 14px 14px 4px;box-shadow:var(--shadow)}
-.puk-label{display:block;margin-bottom:6px;font-size:11px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
-.puk-digits{display:flex;align-items:baseline;gap:.5ch;font-family:var(--mono);font-size:clamp(2rem,5vw,2.9rem);font-weight:600;letter-spacing:.04em;color:var(--ink);font-variant-numeric:tabular-nums lining-nums;line-height:1.1}
-.puk-digits span{color:var(--faint);font-size:.5em;padding:0 .1em}
-.puk-note{margin:8px 0 0;font-size:12.5px;color:var(--muted);max-width:38ch}
-.copy{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface-2);border-radius:9px;padding:9px 14px;font-size:12.5px;font-weight:500;color:var(--ink-soft);transition:all .2s var(--ease);white-space:nowrap}
-.copy:hover{border-color:var(--line-strong);color:var(--ink);background:var(--surface)}
-.copy svg{width:14px;height:14px}
-.copy.done{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
-
-/* two-column detail */
-.detail{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(26px,5vw,64px);margin-top:clamp(26px,3.5vw,36px)}
-.detail h3{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--faint)}
-.detail p{margin:0;font-size:.97rem;line-height:1.66;color:var(--muted)}
-.needs ul{list-style:none;margin:0;padding:0;display:grid;gap:11px}
-.needs li{position:relative;padding-left:20px;font-size:.97rem;line-height:1.6;color:var(--ink-soft)}
-.needs li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:2px;background:var(--accent);opacity:.85}
-.needs li strong{color:var(--ink);font-weight:600}
-@media (max-width:760px){.detail{grid-template-columns:1fr;gap:26px}}
-
-/* ---------- checklist ---------- */
-.after{margin-top:clamp(20px,3vw,34px);padding:clamp(24px,4vw,38px);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);position:relative;z-index:1;scroll-margin-top:92px}
-.after-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
-.after h2{margin:0;font-size:clamp(1.35rem,2.6vw,1.7rem);letter-spacing:-.02em;font-weight:600}
-.after .sub{margin:0 0 20px;font-size:13.5px;color:var(--muted)}
-.checklist{display:grid;gap:0;border-top:1px solid var(--line)}
-.check{display:flex;align-items:flex-start;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;transition:opacity .2s var(--ease)}
-.check:last-child{border-bottom:0;padding-bottom:2px}
-.box{flex:none;width:21px;height:21px;margin-top:2px;border:1.5px solid var(--line-strong);border-radius:6px;display:grid;place-items:center;transition:all .2s var(--ease);background:var(--bg)}
-.box svg{width:12px;height:12px;opacity:0;transform:scale(.6);transition:all .18s var(--ease);color:#fff}
-.check input{position:absolute;opacity:0;pointer-events:none}
-.check input:checked + .box{background:var(--accent);border-color:var(--accent)}
-.check input:checked + .box svg{opacity:1;transform:scale(1)}
-.check input:focus-visible + .box{outline:2px solid var(--accent);outline-offset:3px}
-.check .txt{font-size:.97rem;line-height:1.55;color:var(--ink-soft);padding-top:1px}
-.check input:checked ~ .txt{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line-strong);text-decoration-thickness:1px}
-.reset{align-self:flex-start;border:0;background:none;padding:2px 0;font-size:12px;color:var(--faint);text-decoration:underline;text-underline-offset:3px;transition:color .2s}
-.reset:hover{color:var(--ink)}
-
-/* store strip */
-.store{margin-top:clamp(26px,4vw,44px);display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px;padding:22px 0 0;border-top:1px solid var(--line);position:relative;z-index:1}
-.field{display:flex;flex-direction:column;gap:10px}
-.field label{font-size:10.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--faint)}
-.field .line{height:26px;border-bottom:1px solid var(--line-strong)}
-@media (max-width:640px){.store{grid-template-columns:1fr;gap:14px}}
-
-/* ---------- footer ---------- */
-footer{position:relative;z-index:1;margin-top:clamp(56px,7vw,84px);padding:26px 0 44px;border-top:1px solid var(--line)}
-.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:12.5px;color:var(--muted)}
-.foot a{color:var(--ink-soft);border-bottom:1px solid var(--line-strong);padding-bottom:1px;transition:color .2s,border-color .2s}
-.foot a:hover{color:var(--accent);border-color:var(--accent)}
-.foot .url{display:inline-flex;align-items:center;gap:7px}
-.foot .url svg{width:13px;height:13px;color:var(--faint)}
-
-/* reveal — progressive enhancement: visible unless JS marks the page */
-.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
-
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-
-/* ---------- print ---------- */
-@media print{
-  @page{size:A4;margin:12mm 13mm 11mm}
-  body{background:#fff!important;color:#000!important;font-size:10pt;line-height:1.42}
-  body::before,.topbar,.jump,.reset,.copy,.foot .url,.icon-btn,.text-btn,.pill{display:none!important}
-  .wrap{width:100%;max-width:none}
-  .hero{padding:0 0 6mm}
-  h1{font-size:25pt;line-height:1.02}
-  h1 em{font-size:27pt}
-  .lede{font-size:10pt;margin-top:4mm;max-width:none}
-  .hero-note{font-size:8.5pt;margin-top:3mm;gap:4mm 8mm}
-  .request{break-inside:auto;padding:5mm 0 6mm;border-color:#ddd}
-  .req-head{break-after:avoid;page-break-after:avoid}
-  .req-lead{break-after:avoid;page-break-after:avoid}
-  .request h2{font-size:14.5pt;max-width:none;line-height:1.12}
-  .req-num{font-size:1.6rem;padding-top:0}
-  .req-lead{font-size:9.5pt;margin-top:2.5mm;max-width:none}
-  .puk{box-shadow:none;background:#fafafa;border-color:#ddd;padding:3mm 4mm;margin-top:3mm;break-inside:avoid}
-  .puk-digits{font-size:16pt}
-  .puk-label,.puk-note{font-size:8.5pt}
-  .detail{grid-template-columns:1fr 1.15fr!important;gap:7mm;margin-top:4mm;break-inside:avoid}
-  .detail h3{font-size:8.5pt;margin-bottom:2mm}
-  .detail p,.needs li{font-size:9pt;line-height:1.45}
-  .needs ul{gap:1.6mm}
-  .after{box-shadow:none;border-color:#ddd;padding:5mm;margin-top:5mm;break-inside:avoid}
-  .after h2{font-size:13pt}
-  .after .sub{font-size:8.5pt;margin-bottom:3mm}
-  .check{padding:2.2mm 0}
-  .check .txt{font-size:9pt}
-  footer{margin-top:5mm;padding:3mm 0 0}
-  .store{margin-top:4mm;gap:6mm}
-  .reveal{opacity:1!important;transform:none!important}
-  a{text-decoration:none}
-}
-</style>
-<script defer src="https://umami.aicorelab.in/script.js" data-website-id="b6646ebf-0134-4440-b9d7-693491aaaeb8"></script>
-<script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="5"></script>
 </head>
 <body>
-<a class="skip" href="#requests">Skip to the requests</a>
+<a class="skip" href="#requests" data-i18n="skip_link">Skip to the requests</a>
 
-<header class="topbar" id="topbar">
-  <div class="wrap topbar-inner">
+<header class="appbar">
+  <div class="appbar-inner">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">Vi</span>
-      <span class="brand-sep" aria-hidden="true">/</span>
-      <strong>SIM request sheet</strong>
+      <span class="brand-label" data-i18n="brand_label">SIM request sheet</span>
     </div>
     <div class="actions">
-      <span class="pill"><span class="dot" aria-hidden="true"></span>At the store</span>
-      <button class="text-btn" id="printBtn" type="button">Print</button>
-      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
-        <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2M12 19.4v2M4.6 12h-2M21.4 12h-2M5.4 5.4l-1.4-1.4M20 20l-1.4-1.4M18.6 5.4L20 4M4 20l1.4-1.4"/></svg>
-        <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" style="display:none"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+      <div class="seg" role="group" aria-label="Switch language" data-i18n-aria="ui_lang_switch">
+        <button type="button" data-set-lang="en" aria-pressed="true" data-i18n="lang_en">English</button>
+        <button type="button" data-set-lang="mr" aria-pressed="false" data-i18n="lang_mr">मराठी</button>
+      </div>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" data-i18n-aria="ui_theme_dark">
+        <svg class="ic-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M17.5 12.5A7.5 7.5 0 0 1 7.5 2.5a7.5 7.5 0 1 0 10 10Z" stroke-linecap="round"/></svg>
+        <svg class="ic-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M16 4l-1.4 1.4M5.4 14.6L4 16" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-primary" id="print-button" type="button">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M5.5 7V3.5h9V7M5.5 13.5h-2a1.5 1.5 0 0 1-1.5-1.5V8.5A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v3.5a1.5 1.5 0 0 1-1.5 1.5h-2M5.5 10h9v6.5h-9z" stroke-linecap="round"/></svg>
+        <span class="btn-label" data-i18n="ui_print">Print</span>
       </button>
     </div>
   </div>
 </header>
 
-<main id="main">
-  <section class="hero wrap">
-    <p class="eyebrow">Customer request · Vi Store visit</p>
-    <h1>Five things I need<br><em>from Vi <span class="accent">today.</span></em></h1>
-    <p class="lede">I’m here about my SIM. Instead of explaining the same story at every counter, everything I need is written down on this page. Please work through it with me — in any order you prefer.</p>
-    <div class="hero-note">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3.5 19 7v5.2c0 4-2.9 7.1-7 8.3-4.1-1.2-7-4.3-7-8.3V7l7-3.5Z"/><path d="m9 12 2 2 4-4.2"/></svg> Please verify before you change anything</span>
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.2 1.9"/></svg> About 10 minutes at the counter</span>
+<main>
+  <div class="page">
+    <div class="hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero_eyebrow">Customer request · Vi store</span></p>
+      <h1 data-i18n="hero_headline">Five things I need from Vi today.</h1>
+      <p class="lede" data-i18n="hero_lede">Everything I need is written here, so we do not repeat it at each counter. Take the five in any order.</p>
+      <ul class="meta">
+        <li>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M10 2.5 12 4l2.5-.3.8 2.4 2 1.6-1 2.3.4 2.5-2.3 1-1.3 2.1-2.2-.9-2.4.7-1.5-2L5 12.2l-2.3-.9.9-2.4-.7-2.5 2.2-1L4.2 4l2.4.3L8 2.5Z" stroke-linecap="round"/><path d="m7.3 10.2 1.9 1.9 3.5-3.6" stroke-linecap="round"/></svg>
+          <span data-i18n="hero_meta_1">Verify before you change anything</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 1.8" stroke-linecap="round"/></svg>
+          <span data-i18n="hero_meta_2">About 10 minutes at the counter</span>
+        </li>
+      </ul>
     </div>
-  </section>
 
-  <nav class="jump wrap" aria-label="Jump to a request">
-    <a href="#puk"><span class="n">01</span><span class="t">PUK verification</span></a>
-    <a href="#locks"><span class="n">02</span><span class="t">Remove SIM &amp; PUK lock</span></a>
-    <a href="#health"><span class="n">03</span><span class="t">SIM health check</span></a>
-    <a href="#ownership"><span class="n">04</span><span class="t">Ownership transfer</span></a>
-    <a href="#data"><span class="n">05</span><span class="t">Family data borrowing</span></a>
-  </nav>
+    <nav class="jump" aria-label="Requests">
+      <a href="#r1"><span class="n">01</span><span data-i18n="item_1_nav">PUK check</span></a>
+      <a href="#r2"><span class="n">02</span><span data-i18n="item_2_nav">Remove locks</span></a>
+      <a href="#r3"><span class="n">03</span><span data-i18n="item_3_nav">SIM health</span></a>
+      <a href="#r4"><span class="n">04</span><span data-i18n="item_4_nav">Ownership transfer</span></a>
+      <a href="#r5"><span class="n">05</span><span data-i18n="item_5_nav">Family data</span></a>
+    </nav>
 
-  <div class="requests wrap" id="requests">
+    <div class="card asks" id="requests">
+      <article class="ask" id="r1">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">01</span>
+          <div>
+            <p class="kicker" data-i18n="item_1_kicker">The code I was given</p>
+            <h2 data-i18n="item_1_title">Is this PUK correct for this SIM?</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_1_lead">A Vi executive gave me PUK 27118753. I have not used it. Check it against this SIM&#x27;s record first.</p>
+        <div class="puk">
+          <div>
+            <span class="puk-label" data-i18n="item_1_puk_label">PUK given to me</span>
+            <div class="puk-digits" aria-label="2711 8753"><span>2711</span><span class="sep" aria-hidden="true">·</span><span>8753</span></div>
+            <p class="caution" data-i18n="item_1_caution">A wrong PUK entry can bar this SIM and force a replacement.</p>
+          </div>
+          <button class="btn btn-outline puk-copy" id="copy-puk" type="button">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><rect x="7.5" y="7.5" width="9" height="9" rx="1.5"/><path d="M12.5 7.5v-2a1.5 1.5 0 0 0-1.5-1.5h-7A1.5 1.5 0 0 0 2.5 4h2" stroke-linecap="round"/></svg>
+            <span class="puk-copy-label" data-i18n="item_1_ui_copy">Copy PUK</span>
+          </button>
+        </div>
+        <ul class="bullets">
+          <li data-i18n="item_1_bullet_1">Confirm 27118753 is right before entry, or read out the correct PUK.</li>
+          <li data-i18n="item_1_bullet_2">Read the current PIN and how many PUK attempts are left.</li>
+        </ul>
+      </article>
 
-    <!-- 01 -->
-    <article class="request reveal" id="puk">
-      <div class="req-head">
-        <span class="req-num" aria-hidden="true">01</span>
+      <article class="ask" id="r2">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">02</span>
+          <div>
+            <p class="kicker" data-i18n="item_2_kicker">What I want changed</p>
+            <h2 data-i18n="item_2_title">Remove the SIM and PUK lock permanently.</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_2_lead">The SIM should never ask for a PIN or PUK again: after a restart, after re-inserting, or in another phone. Remove it on the SIM itself.</p>
+        <ul class="bullets">
+          <li data-i18n="item_2_bullet_1">Disable both the PIN lock and the PUK lock.</li>
+          <li data-i18n="item_2_bullet_2">Confirm it is permanent, not just for this phone or session.</li>
+          <li data-i18n="item_2_bullet_3">Restart the phone here and show no code is asked.</li>
+          <li data-i18n="item_2_bullet_4">If it cannot be removed, say why and give the alternative.</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r3">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">03</span>
+          <div>
+            <p class="kicker" data-i18n="item_3_kicker">Before anything changes</p>
+            <h2 data-i18n="item_3_title">Does this SIM have any issues on record?</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_3_lead">Check the number end to end. If it is clean, say so; if not, note it so we fix it today.</p>
+        <ul class="bullets">
+          <li data-i18n="item_3_bullet_1">Is the SIM active, and is this the number I think it is?</li>
+          <li data-i18n="item_3_bullet_2">Plan, expiry, pending renewal, payment, or open service request.</li>
+          <li data-i18n="item_3_bullet_3">Bars, blocks, complaints, fraud flags, or locks on the number.</li>
+          <li data-i18n="item_3_bullet_4">Data, SMS, calls, and 4G/5G provisioning all enabled.</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r4">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">04</span>
+          <div>
+            <p class="kicker" data-i18n="item_4_kicker">A process question</p>
+            <h2 data-i18n="item_4_title">How do I transfer this SIM to my name?</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_4_lead">The SIM is not in my name and I want it to be. Walk me through the process and start it today if you can.</p>
+        <ul class="bullets">
+          <li data-i18n="item_4_bullet_1">Documents and consent form, from me and the current owner, and who signs.</li>
+          <li data-i18n="item_4_bullet_2">Can this store do it, or only the app, email or flagship store?</li>
+          <li data-i18n="item_4_bullet_3">Timeline, cost, and whether number, plan and balance stay the same.</li>
+          <li data-i18n="item_4_bullet_4">A reference number when it is submitted.</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r5">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">05</span>
+          <div>
+            <p class="kicker" data-i18n="item_5_kicker">Sharing within family</p>
+            <h2 data-i18n="item_5_title">How do I borrow data from a family member?</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_5_lead">I understand Vi lets family members share data. Set it up on a family member&#x27;s number and show me it active before I leave.</p>
+        <ul class="bullets">
+          <li data-i18n="item_5_bullet_1">Exact steps, and where this sits in the Vi app.</li>
+          <li data-i18n="item_5_bullet_2">Who approves it: me, the family member, or both.</li>
+          <li data-i18n="item_5_bullet_3">Prepaid and postpaid: data amount, duration, and charges.</li>
+          <li data-i18n="item_5_bullet_4">Set it up on the family number and confirm it is active.</li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="card checklist" aria-labelledby="checklist-title">
+      <div class="checklist-head">
         <div>
-          <p class="req-kicker">The code I was given</p>
-          <h2>Is this PUK actually correct for my SIM?</h2>
+          <h3 id="checklist-title" data-i18n="checklist_title">Before I leave the store</h3>
+          <p class="checklist-note" data-i18n="checklist_note">Tick together so nothing is left half done.</p>
         </div>
+        <button class="reset" id="reset-checks" type="button" data-i18n="checklist_ui_reset">Reset</button>
       </div>
-      <p class="req-lead">A Vi executive member shared the PUK <strong>27118753</strong> with me. I have <strong>not</strong> used it yet — I would like it verified against this SIM’s records first, because a wrong PUK entry can permanently block the SIM.</p>
+      <div class="checks">
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="1">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_1">PUK verified, with SIM and PUK lock removed permanently.</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="2">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_2">SIM health check done, findings noted or fixed.</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="3">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_3">Ownership transfer started, documents and next step confirmed.</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="4">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_4">Family data borrowing active.</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="5">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_5">Reference number for this visit.</span>
+        </label>
+      </div>
+    </section>
 
-      <div class="puk">
-        <div>
-          <span class="puk-label">PUK given to me</span>
-          <div class="puk-digits" aria-label="PUK 2 7 1 1 8 7 5 3">2711<span>·</span>8753</div>
-          <p class="puk-note">Do not enter this until it is confirmed for this SIM.</p>
-        </div>
-        <button class="copy" id="copyPuk" type="button" data-puk="27118753">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.2A2.2 2.2 0 0 0 13.3 4H6.2A2.2 2.2 0 0 0 4 6.2v7.1A2.2 2.2 0 0 0 6.2 15.5H8.5"/></svg>
-          <span>Copy PUK</span>
-        </button>
+    <section class="store" aria-label="Handled by / Date / Reference no.">
+      <div class="field">
+        <label data-i18n="store_field_1">Handled by</label>
+        <div class="field-line"></div>
       </div>
+      <div class="field">
+        <label data-i18n="store_field_2">Date</label>
+        <div class="field-line"></div>
+      </div>
+      <div class="field">
+        <label data-i18n="store_field_3">Reference no.</label>
+        <div class="field-line"></div>
+      </div>
+    </section>
 
-      <div class="detail">
-        <div>
-          <h3>Why I’m asking</h3>
-          <p>A PUK is the last-resort unlock for the SIM. It only works a limited number of times; too many wrong attempts can bar the SIM and force a replacement. So before we try it, I’d like it confirmed from your system — not from memory.</p>
-        </div>
-        <div class="needs">
-          <h3>What I need from you</h3>
-          <ul>
-            <li>Check <strong>27118753</strong> against this SIM’s record and tell me whether it is the correct PUK.</li>
-            <li>If it is different, read out the correct PUK and the current PIN.</li>
-            <li>Tell me how many PUK attempts are left before we use it.</li>
-            <li>Please do not attempt the PUK until it is verified.</li>
-          </ul>
-        </div>
+    <section class="notes" aria-hidden="true">
+      <h4 data-i18n="print_notes">Notes for this visit</h4>
+      <div class="notes-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
       </div>
-    </article>
+    </section>
 
-    <!-- 02 -->
-    <article class="request reveal" id="locks">
-      <div class="req-head">
-        <span class="req-num" aria-hidden="true">02</span>
-        <div>
-          <p class="req-kicker">What I want changed</p>
-          <h2>Remove the SIM lock and PUK lock — permanently.</h2>
-        </div>
+    <footer>
+      <div class="foot">
+        <span data-i18n="footer_line">Five asks, one counter, one conversation.</span>
+        <a href="https://viissue.aicorelab.in/" data-i18n="footer_url">viissue.aicorelab.in</a>
       </div>
-      <p class="req-lead">I want the SIM to stop asking for a PIN or PUK altogether — after a restart, after re-inserting the SIM, and if I move it to another phone. Not just bypassed for today’s session. The lock should be removed on the SIM itself.</p>
-
-      <div class="detail">
-        <div>
-          <h3>What “permanently” means to me</h3>
-          <p>Right now the SIM can ask for a code at the worst moment, and the PUK is my only way back in. I’d like that lock switched off at the source, so there is nothing left to forget or mistype later.</p>
-        </div>
-        <div class="needs">
-          <h3>What I need from you</h3>
-          <ul>
-            <li>Disable the <strong>PIN lock</strong> and the <strong>PUK lock</strong> on this SIM.</li>
-            <li>Confirm the change is permanent — not just for this phone or this session.</li>
-            <li>Test it: restart the phone and confirm no code is requested.</li>
-            <li>If Vi cannot remove it, explain exactly why and what the alternative is.</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-
-    <!-- 03 -->
-    <article class="request reveal" id="health">
-      <div class="req-head">
-        <span class="req-num" aria-hidden="true">03</span>
-        <div>
-          <p class="req-kicker">Before anything changes</p>
-          <h2>Does this SIM have any issues on record?</h2>
-        </div>
-      </div>
-      <p class="req-lead">I’d like the number checked end to end. If something is wrong — a block, a pending request, a provisioning problem — I’d rather find it now than after we’ve made changes.</p>
-
-      <div class="detail">
-        <div>
-          <h3>Please check, not assume</h3>
-          <p>Look at the SIM’s live status in your system and tell me what you see. If everything is clean, say so plainly. If not, note it down so we can fix it in the same visit.</p>
-        </div>
-        <div class="needs">
-          <h3>What I need from you</h3>
-          <ul>
-            <li><strong>Activation and status</strong> — is the SIM active, and is this the number I think it is?</li>
-            <li><strong>Plan and validity</strong> — current plan, expiry, and any pending renewal or payment.</li>
-            <li><strong>Bars and blocks</strong> — any outgoing or incoming bar, complaint, fraud flag, or lock on the number.</li>
-            <li><strong>Services</strong> — data, SMS, calls, and 4G/5G provisioning all enabled.</li>
-            <li>Any <strong>pending service request</strong> already open on this number.</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-
-    <!-- 04 -->
-    <article class="request reveal" id="ownership">
-      <div class="req-head">
-        <span class="req-num" aria-hidden="true">04</span>
-        <div>
-          <p class="req-kicker">A process question</p>
-          <h2>How do I transfer this SIM’s ownership to my name?</h2>
-        </div>
-      </div>
-      <p class="req-lead">The SIM is not registered in my name, and I want it to be. Please walk me through the full process and, if this store can start it, begin it today.</p>
-
-      <div class="detail">
-        <div>
-          <h3>The outcome I want</h3>
-          <p>The number registered to me, with the same plan and balance, and a reference I can follow up on. If it can’t be completed today, I want to know the exact next step.</p>
-        </div>
-        <div class="needs">
-          <h3>What I need to know</h3>
-          <ul>
-            <li>Which <strong>documents</strong> are needed from me and from the current owner?</li>
-            <li>Is a <strong>consent or transfer form</strong> required, and who signs it?</li>
-            <li>Can it be done <strong>in this store</strong>, or only through the Vi app, email, or a flagship store?</li>
-            <li>How long does it take, and what does it <strong>cost</strong>?</li>
-            <li>Will the <strong>number, plan, and balance</strong> stay the same?</li>
-            <li>What <strong>proof or reference number</strong> do I get when it is submitted?</li>
-          </ul>
-        </div>
-      </div>
-    </article>
-
-    <!-- 05 -->
-    <article class="request reveal" id="data">
-      <div class="req-head">
-        <span class="req-num" aria-hidden="true">05</span>
-        <div>
-          <p class="req-kicker">A newer Vi feature</p>
-          <h2>How do I borrow data from a family member?</h2>
-        </div>
-      </div>
-      <p class="req-lead">I understand Vi now lets family members share or borrow data from one another. I’d like to set this up with a family member’s Vi number — please explain the steps and help me activate it before I leave.</p>
-
-      <div class="detail">
-        <div>
-          <h3>What I want working</h3>
-          <p>My number using data from a family member’s plan when mine runs out, with clear limits and no surprise charges. I’d like to see it active — not just hear how it works.</p>
-        </div>
-        <div class="needs">
-          <h3>What I need to know</h3>
-          <ul>
-            <li>The <strong>exact steps</strong>, and where in the Vi app this feature sits.</li>
-            <li>Who must <strong>approve</strong> it — me, the family member, or both of us?</li>
-            <li>How much data can be borrowed, and <strong>for how long</strong>?</li>
-            <li>Does it work on <strong>prepaid and postpaid</strong>, and are there any charges?</li>
-            <li>Set it up with my family member’s number and <strong>confirm it is active</strong>.</li>
-          </ul>
-        </div>
-      </div>
-    </article>
+    </footer>
   </div>
-
-  <section class="after wrap reveal" id="confirm" aria-labelledby="confirmTitle">
-    <div class="after-head">
-      <h2 id="confirmTitle">Before I leave the store</h2>
-      <button class="reset" id="resetChecks" type="button">Reset</button>
-    </div>
-    <p class="sub">Tick these off together, so nothing is left half-done.</p>
-    <div class="checklist" id="checklist">
-      <label class="check"><input type="checkbox" data-check="puk"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="txt">PUK verified, and the SIM and PUK lock removed permanently.</span></label>
-      <label class="check"><input type="checkbox" data-check="health"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="txt">SIM health check done — anything found has been noted or fixed.</span></label>
-      <label class="check"><input type="checkbox" data-check="owner"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="txt">Ownership transfer started, with documents and next step confirmed.</span></label>
-      <label class="check"><input type="checkbox" data-check="data"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="txt">Family data borrowing set up and shown as active.</span></label>
-      <label class="check"><input type="checkbox" data-check="ref"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="txt">I have a reference number for today’s visit.</span></label>
-    </div>
-
-    <div class="store" aria-label="For store use">
-      <div class="field"><label for="staffName">Handled by</label><div class="line"></div></div>
-      <div class="field"><label for="visitDate">Date</label><div class="line"></div></div>
-      <div class="field"><label for="refNo">Reference no.</label><div class="line"></div></div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap foot">
-      <div class="url">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.4"/><path d="M3.8 12h16.4M12 3.6c2.4 2.4 3.6 5.4 3.6 8.4s-1.2 6-3.6 8.4c-2.4-2.4-3.6-5.4-3.6-8.4s1.2-6 3.6-8.4Z"/></svg>
-        <a href="https://viissue.aicorelab.in/">viissue.aicorelab.in</a>
-      </div>
-      <span>Prepared so this visit takes one conversation, not five.</span>
-    </div>
-  </footer>
 </main>
 
-<script>
-(function () {
-  var root = document.documentElement;
-  var btn = document.getElementById('themeBtn');
-  var sun = document.getElementById('iconSun');
-  var moon = document.getElementById('iconMoon');
-
-  function paint(theme) {
-    var dark = theme === 'dark';
-    root.setAttribute('data-theme', dark ? 'dark' : 'light');
-    btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
-    btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-    sun.style.display = dark ? 'none' : '';
-    moon.style.display = dark ? '' : 'none';
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', dark ? '#0b0c0e' : '#fafaf9');
-  }
-
-  paint(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light');
-
-  btn.addEventListener('click', function () {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    paint(next);
-    try { localStorage.setItem('vi-theme', next); } catch (e) {}
-  });
-
-  // copy PUK
-  var copy = document.getElementById('copyPuk');
-  copy.addEventListener('click', function () {
-    var puk = copy.getAttribute('data-puk');
-    var done = function () {
-      var label = copy.querySelector('span');
-      var old = label.textContent;
-      copy.classList.add('done');
-      label.textContent = 'Copied';
-      setTimeout(function () { copy.classList.remove('done'); label.textContent = old; }, 1800);
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(puk).then(done, fallback);
-    } else { fallback(); }
-    function fallback() {
-      var ta = document.createElement('textarea');
-      ta.value = puk; ta.setAttribute('readonly', '');
-      ta.style.cssText = 'position:fixed;left:-9999px';
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done(); } catch (e) {}
-      document.body.removeChild(ta);
-    }
-  });
-
-  // print
-  document.getElementById('printBtn').addEventListener('click', function () { window.print(); });
-
-  // sticky bar
-  var topbar = document.getElementById('topbar');
-  var sentinel = document.querySelector('.hero');
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      topbar.classList.toggle('is-stuck', !entries[0].isIntersecting);
-    }, { rootMargin: '0px 0px -99% 0px' }).observe(sentinel);
-  }
-
-  // reveal
-  var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '120px 0px 120px 0px', threshold: 0.01 });
-    reveals.forEach(function (el) { io.observe(el); });
-    // Safety: never leave content hidden if the observer cannot fire.
-    setTimeout(function () {
-      reveals.forEach(function (el) {
-        var r = el.getBoundingClientRect();
-        if (r.top < window.innerHeight) el.classList.add('in');
-      });
-    }, 1200);
-  } else {
-    reveals.forEach(function (el) { el.classList.add('in'); });
-  }
-
-  // active index link
-  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a'));
-  if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id); });
-      });
-    }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
-    document.querySelectorAll('.request').forEach(function (s) { spy.observe(s); });
-  }
-
-  // checklist persistence
-  var boxes = Array.prototype.slice.call(document.querySelectorAll('[data-check]'));
-  try {
-    var saved = JSON.parse(localStorage.getItem('vi-checks') || '{}');
-    boxes.forEach(function (b) { if (saved[b.dataset.check]) b.checked = true; });
-  } catch (e) {}
-  boxes.forEach(function (b) {
-    b.addEventListener('change', function () {
-      var state = {};
-      boxes.forEach(function (x) { state[x.dataset.check] = x.checked; });
-      try { localStorage.setItem('vi-checks', JSON.stringify(state)); } catch (e) {}
-    });
-  });
-  document.getElementById('resetChecks').addEventListener('click', function () {
-    boxes.forEach(function (b) { b.checked = false; });
-    try { localStorage.removeItem('vi-checks'); } catch (e) {}
-  });
-})();
-</script>
+<script src="/assets/copy.js"></script>
+<script src="/assets/app.js"></script>
+<script defer src="https://umami.aicorelab.in/script.js" data-website-id="b6646ebf-0134-4440-b9d7-693491aaaeb8"></script>
+<script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="5"></script>
 </body>
 </html>

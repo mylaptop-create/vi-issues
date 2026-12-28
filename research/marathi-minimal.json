@@ -1,0 +1,407 @@
+{
+  "page_title": {
+    "en": "Vi SIM: five things to sort at the store",
+    "mr": "Vi सिम: स्टोअरमध्ये सोडवायच्या पाच गोष्टी"
+  },
+  "page_description": {
+    "en": "PUK check, permanent lock removal, SIM health check, ownership transfer, family data borrowing. One page for a Vi store visit.",
+    "mr": "PUK तपासणी, लॉक कायमचा काढणे, सिम तपासणी, मालकी हस्तांतरण, कुटुंबाकडून डेटा उधारी. Vi स्टोअर भेटीसाठी एकच पान."
+  },
+  "brand_name": {
+    "en": "Vi",
+    "mr": "Vi"
+  },
+  "brand_label": {
+    "en": "SIM request sheet",
+    "mr": "सिम विनंतीपत्र"
+  },
+  "ui_print": {
+    "en": "Print",
+    "mr": "प्रिंट"
+  },
+  "ui_theme": {
+    "en": "Dark mode",
+    "mr": "डार्क मोड"
+  },
+  "hero_eyebrow": {
+    "en": "Customer request · Vi store",
+    "mr": "ग्राहक विनंती · Vi स्टोअर"
+  },
+  "hero_headline": {
+    "en": "Five things I need from Vi today.",
+    "mr": "मला Vi कडून आज हव्या पाच गोष्टी."
+  },
+  "hero_lede": {
+    "en": "Everything I need is written here, so we do not repeat it at each counter. Take the five in any order.",
+    "mr": "मला काय हवे आहे ते सगळे इथे लिहिले आहे, म्हणजे प्रत्येक काउंटरवर ते पुन्हा सांगावे लागणार नाही. हे पाचही कोणत्याही क्रमाने पाहा."
+  },
+  "hero_meta_1": {
+    "en": "Verify before you change anything",
+    "mr": "काहीही बदलण्यापूर्वी खात्री करा"
+  },
+  "hero_meta_2": {
+    "en": "About 10 minutes at the counter",
+    "mr": "काउंटरवर साधारण 10 मिनिटे"
+  },
+  "item_1_nav": {
+    "en": "PUK check",
+    "mr": "पीयूके तपासणी"
+  },
+  "item_2_nav": {
+    "en": "Remove locks",
+    "mr": "लॉक काढणे"
+  },
+  "item_3_nav": {
+    "en": "SIM health",
+    "mr": "सिम तपासणी"
+  },
+  "item_4_nav": {
+    "en": "Ownership transfer",
+    "mr": "मालकी हस्तांतरण"
+  },
+  "item_5_nav": {
+    "en": "Family data",
+    "mr": "कुटुंबाचा डेटा"
+  },
+  "item_1_kicker": {
+    "en": "The code I was given",
+    "mr": "मला दिलेला कोड"
+  },
+  "item_1_title": {
+    "en": "Is this PUK correct for this SIM?",
+    "mr": "हा PUK या सिमसाठी बरोबर आहे का?"
+  },
+  "item_1_lead": {
+    "en": "A Vi executive gave me PUK 27118753. I have not used it. Check it against this SIM's record first.",
+    "mr": "Vi च्या एका कर्मचाऱ्याने मला PUK 27118753 दिला. तो अजून वापरलेला नाही. आधी या सिमच्या रेकॉर्डशी जुळतो का ते तपासा."
+  },
+  "item_1_puk_label": {
+    "en": "PUK given to me",
+    "mr": "मला दिलेला PUK"
+  },
+  "item_1_puk_digits": {
+    "en": "2711 8753",
+    "mr": "2711 8753"
+  },
+  "item_1_caution": {
+    "en": "A wrong PUK entry can bar this SIM and force a replacement.",
+    "mr": "चुकीचा PUK टाकला तर ही सिम बंद होऊ शकते आणि नवीन सिम घ्यावी लागू शकते."
+  },
+  "item_1_bullet_1": {
+    "en": "Confirm 27118753 is right before entry, or read out the correct PUK.",
+    "mr": "टाकण्यापूर्वी 27118753 हाच बरोबर आहे याची खात्री करा, किंवा बरोबर PUK सांगा."
+  },
+  "item_1_bullet_2": {
+    "en": "Read the current PIN and how many PUK attempts are left.",
+    "mr": "सध्याचा PIN आणि PUK चे किती प्रयत्न शिल्लक आहेत ते सांगा."
+  },
+  "item_1_ui_copy": {
+    "en": "Copy PUK",
+    "mr": "PUK कॉपी करा"
+  },
+  "item_2_kicker": {
+    "en": "What I want changed",
+    "mr": "मला काय बदलून हवे"
+  },
+  "item_2_title": {
+    "en": "Remove the SIM and PUK lock permanently.",
+    "mr": "सिम लॉक आणि PUK लॉक कायमचे काढून टाका."
+  },
+  "item_2_lead": {
+    "en": "The SIM should never ask for a PIN or PUK again: after a restart, after re-inserting, or in another phone. Remove it on the SIM itself.",
+    "mr": "सिम पुन्हा कधीच PIN किंवा PUK मागू नये: रीस्टार्ट केल्यावर, काढून पुन्हा घातल्यावर, किंवा दुसऱ्या मोबाईलमध्ये. तो लॉक सिमवरूनच काढा."
+  },
+  "item_2_bullet_1": {
+    "en": "Disable both the PIN lock and the PUK lock.",
+    "mr": "PIN लॉक आणि PUK लॉक: दोन्ही बंद करा."
+  },
+  "item_2_bullet_2": {
+    "en": "Confirm it is permanent, not just for this phone or session.",
+    "mr": "हा बदल कायमचा आहे — फक्त या फोनसाठी किंवा आजच्या वेळेसाठी नाही, याची खात्री द्या."
+  },
+  "item_2_bullet_3": {
+    "en": "Restart the phone here and show no code is asked.",
+    "mr": "इथेच फोन रीस्टार्ट करा आणि कोड मागत नाही हे दाखवा."
+  },
+  "item_2_bullet_4": {
+    "en": "If it cannot be removed, say why and give the alternative.",
+    "mr": "काढता येत नसेल, तर का ते सांगा आणि दुसरा पर्याय द्या."
+  },
+  "item_3_kicker": {
+    "en": "Before anything changes",
+    "mr": "काहीही बदलण्यापूर्वी"
+  },
+  "item_3_title": {
+    "en": "Does this SIM have any issues on record?",
+    "mr": "या सिमच्या रेकॉर्डवर काही अडचण आहे का?"
+  },
+  "item_3_lead": {
+    "en": "Check the number end to end. If it is clean, say so; if not, note it so we fix it today.",
+    "mr": "हा नंबर सुरुवातीपासून शेवटपर्यंत तपासा. सगळे ठीक असेल तर सांगा; नसेल तर लिहून घ्या, म्हणजे आजच सोडवता येईल."
+  },
+  "item_3_bullet_1": {
+    "en": "Is the SIM active, and is this the number I think it is?",
+    "mr": "सिम सक्रिय आहे का, आणि हाच नंबर मला वाटतो तोच आहे का?"
+  },
+  "item_3_bullet_2": {
+    "en": "Plan, expiry, pending renewal, payment, or open service request.",
+    "mr": "प्लॅन, मुदत, प्रलंबित नूतनीकरण, पेमेंट, किंवा खुली सेवा विनंती."
+  },
+  "item_3_bullet_3": {
+    "en": "Bars, blocks, complaints, fraud flags, or locks on the number.",
+    "mr": "नंबरवर बार, ब्लॉक, तक्रारी, फ्रॉड फ्लॅग किंवा लॉक."
+  },
+  "item_3_bullet_4": {
+    "en": "Data, SMS, calls, and 4G/5G provisioning all enabled.",
+    "mr": "डेटा, SMS, कॉल आणि 4G/5G: सगळे सुरू आहेत का?"
+  },
+  "item_4_kicker": {
+    "en": "A process question",
+    "mr": "प्रक्रियेबद्दल प्रश्न"
+  },
+  "item_4_title": {
+    "en": "How do I transfer this SIM to my name?",
+    "mr": "ही सिम माझ्या नावावर कशी हस्तांतरित करायची?"
+  },
+  "item_4_lead": {
+    "en": "The SIM is not in my name and I want it to be. Walk me through the process and start it today if you can.",
+    "mr": "ही सिम माझ्या नावावर नाही, आणि ती माझ्या नावावर करायची आहे. प्रक्रिया समजावून सांगा, आणि शक्य असेल तर आजच सुरू करा."
+  },
+  "item_4_bullet_1": {
+    "en": "Documents and consent form, from me and the current owner, and who signs.",
+    "mr": "माझ्याकडून आणि सध्याच्या मालकाकडून कागदपत्रे आणि संमती फॉर्म, आणि त्यावर कोण सही करते."
+  },
+  "item_4_bullet_2": {
+    "en": "Can this store do it, or only the app, email or flagship store?",
+    "mr": "हे या स्टोअरमध्ये होऊ शकते का, की फक्त app, ईमेल किंवा मोठ्या स्टोअरमधून?"
+  },
+  "item_4_bullet_3": {
+    "en": "Timeline, cost, and whether number, plan and balance stay the same.",
+    "mr": "किती वेळ लागेल, खर्च किती, आणि नंबर, प्लॅन व शिल्लक तसेच राहतील का."
+  },
+  "item_4_bullet_4": {
+    "en": "A reference number when it is submitted.",
+    "mr": "अर्ज दिल्यावर रेफरन्स क्रमांक."
+  },
+  "item_5_kicker": {
+    "en": "Sharing within family",
+    "mr": "कुटुंबात डेटा शेअर"
+  },
+  "item_5_title": {
+    "en": "How do I borrow data from a family member?",
+    "mr": "कुटुंबातील सदस्याकडून डेटा कसा घ्यायचा?"
+  },
+  "item_5_lead": {
+    "en": "I understand Vi lets family members share data. Set it up on a family member's number and show me it active before I leave.",
+    "mr": "Vi कुटुंबातील सदस्यांना एकमेकांशी डेटा शेअर करू देते, असे समजले. कुटुंबातील सदस्याच्या नंबरवर ते सुरू करा आणि निघण्यापूर्वी चालू असलेले दाखवा."
+  },
+  "item_5_bullet_1": {
+    "en": "Exact steps, and where this sits in the Vi app.",
+    "mr": "नेमक्या पायऱ्या, आणि Vi app मध्ये हे कुठे आहे."
+  },
+  "item_5_bullet_2": {
+    "en": "Who approves it: me, the family member, or both.",
+    "mr": "मंजुरी कोण देते: मी, कुटुंबातील सदस्य, की दोघेही."
+  },
+  "item_5_bullet_3": {
+    "en": "Prepaid and postpaid: data amount, duration, and charges.",
+    "mr": "प्रीपेड आणि पोस्टपेड: किती डेटा, किती काळासाठी, आणि शुल्क."
+  },
+  "item_5_bullet_4": {
+    "en": "Set it up on the family number and confirm it is active.",
+    "mr": "कुटुंबातील सदस्याच्या नंबरवर ते सुरू करा आणि चालू आहे याची खात्री द्या."
+  },
+  "checklist_title": {
+    "en": "Before I leave the store",
+    "mr": "स्टोअरमधून निघण्यापूर्वी"
+  },
+  "checklist_note": {
+    "en": "Tick together so nothing is left half done.",
+    "mr": "हे सोबत टिक करू, म्हणजे काही अर्धवट राहणार नाही."
+  },
+  "checklist_item_1": {
+    "en": "PUK verified, with SIM and PUK lock removed permanently.",
+    "mr": "PUK तपासला, आणि सिम व PUK लॉक कायमचा काढला."
+  },
+  "checklist_item_2": {
+    "en": "SIM health check done, findings noted or fixed.",
+    "mr": "सिम तपासणी झाली, जे आढळले ते नोंदवले किंवा सोडवले."
+  },
+  "checklist_item_3": {
+    "en": "Ownership transfer started, documents and next step confirmed.",
+    "mr": "मालकी हस्तांतरण सुरू, कागदपत्रे आणि पुढचे पाऊल ठरले."
+  },
+  "checklist_item_4": {
+    "en": "Family data borrowing active.",
+    "mr": "कुटुंबाकडून डेटा उधारी चालू."
+  },
+  "checklist_item_5": {
+    "en": "Reference number for this visit.",
+    "mr": "या भेटीचा रेफरन्स क्रमांक."
+  },
+  "checklist_ui_reset": {
+    "en": "Reset",
+    "mr": "रीसेट"
+  },
+  "store_field_1": {
+    "en": "Handled by",
+    "mr": "यांनी हाताळले"
+  },
+  "store_field_2": {
+    "en": "Date",
+    "mr": "दिनांक"
+  },
+  "store_field_3": {
+    "en": "Reference no.",
+    "mr": "रेफरन्स क्रमांक"
+  },
+  "footer_line": {
+    "en": "Five asks, one counter, one conversation.",
+    "mr": "पाच विनंत्या, एक काउंटर, एक संभाषण."
+  },
+  "footer_url": {
+    "en": "viissue.aicorelab.in",
+    "mr": "viissue.aicorelab.in"
+  },
+  "lang_label": {
+    "en": "Language",
+    "mr": "भाषा"
+  },
+  "lang_en": {
+    "en": "English",
+    "mr": "English"
+  },
+  "lang_mr": {
+    "en": "मराठी",
+    "mr": "मराठी"
+  },
+  "ui_lang_switch": {
+    "en": "Switch language",
+    "mr": "भाषा बदला"
+  },
+  "ui_theme_dark": {
+    "en": "Switch to dark mode",
+    "mr": "डार्क मोड करा"
+  },
+  "ui_theme_light": {
+    "en": "Switch to light mode",
+    "mr": "लाइट मोड करा"
+  },
+  "ui_copy_puk": {
+    "en": "Copy PUK",
+    "mr": "PUK कॉपी करा"
+  },
+  "ui_copied": {
+    "en": "Copied",
+    "mr": "कॉपी झाले"
+  },
+  "skip_link": {
+    "en": "Skip to the requests",
+    "mr": "थेट विनंत्यांकडे जा"
+  },
+  "_notes": {
+    "source": "Keys and English values are taken verbatim from research/minimal-copy.md, section 2 'Final copy' (the YAML block), plus the UI keys requested for the language toggle. Nothing from the older long copy was carried over where the minimal English merged or dropped it.",
+    "language": "Marathi (मराठी), Devanagari. Register kept from the accepted pass: plain, polite, spoken-store Marathi, आपण-form to the executive, no bureaucratic nouns. The minimal English is more direct than the old copy ('Check it', 'Remove', 'say why'), so the Marathi imperatives are correspondingly shorter (तपासा, काढा, सांगा, दाखवा) without becoming curt.",
+    "reused_verbatim": "Where the minimal English says the same thing as the accepted copy, the accepted Marathi is reused unchanged: hero_meta_2, item_2_bullet_2, item_3_* (all four bullets), item_4_title's term, item_5_title, item_5_bullet_1, checklist_title, checklist_note, checklist_item_1, checklist_item_2, checklist_ui_reset, store_field_1..3, skip_link, ui_theme_dark/light, ui_copied, item_1_ui_copy.",
+    "adapted": [
+      "hero_headline: the three old slots collapsed to one string; the Marathi keeps the same word order that read well before ('मला Vi कडून आज हव्या पाच गोष्टी.'), so the italic/accent split is simply dropped with the markup.",
+      "hero_lede: rewritten for the new opener ('Everything I need is written here') instead of the old 'I'm here about my SIM' framing.",
+      "item_1_lead / item_1_caution: split differently now — 'not used' and 'check first' moved out of the caution into the lead, and the caution carries only the bar/replace risk. Same three facts, new places.",
+      "item_1_bullet_1 now covers both 'confirm before entry' and 'read out the correct PUK' (old bullets 1 and 2 merged); item_1_bullet_2 covers PIN and attempts together.",
+      "item_3_bullet_2 absorbs the old fifth bullet's 'pending service request' as 'खुली सेवा विनंती'.",
+      "item_4_bullet_1 merges documents, consent form and signer; item_4_bullet_3 merges timeline, cost and plan/balance continuity; item_4_bullet_4 is the reference number alone.",
+      "item_5_bullet_3 merges amount, duration and charges into one prepaid/postpaid line; item_5_bullet_4 merges 'set it up' with 'confirm active' — the English does the same.",
+      "footer_line is the new six-word line ('पाच विनंत्या, एक काउंटर, एक संभाषण.'), replacing the old footer sentence.",
+      "item_2_nav and item_5_nav are now two-word labels to match 'Remove locks' / 'Family data'; item_4_nav shortened to 'मालकी हस्तांतरण' so it fits a five-column cell (the full 'मालकी हक्क हस्तांतरण' would overrun it — it survives in item_4_title-adjacent copy, and nowhere is the concept lost)."
+    ],
+    "kept_in_latin": [
+      "Vi — brand, never transliterated",
+      "PUK — Latin everywhere; the spoken form पीयूके is used deliberately in item_1_nav where the cell is narrow",
+      "PIN — Latin",
+      "SMS — Latin",
+      "4G/5G — Latin",
+      "app — Latin in 'Vi app' (item_4_bullet_2, item_5_bullet_1); 'मोबाईल ॲप' is the alternative if a fully Devanagari pass is wanted",
+      "SIM — written सिम in Marathi (standard Maharashtra usage)"
+    ],
+    "converted_to_marathi": [
+      "reference number → रेफरन्स क्रमांक",
+      "ownership transfer → मालकी हस्तांतरण / हस्तांतरित",
+      "borrow data from a family member → कुटुंबातील सदस्याकडून डेटा घेणे",
+      "bars → बार; provisioning → सेवा सुरू असणे; flagship store → मोठे स्टोअर",
+      "prepaid / postpaid → प्रीपेड / पोस्टपेड",
+      "consent form → संमती फॉर्म"
+    ],
+    "digits": "Digits stay digits in both languages: 27118753 (lead + bullet 1), 2711 8753 (the digits block, kept as one string with the space; the page can still render the middle dot), 10 (minutes), 4G/5G, and the 01–05 section numbers.",
+    "nav_and_buttons_max_12": {
+      "fits": [
+        "item_1_nav पीयूके तपासणी (13 with space)",
+        "item_2_nav लॉक काढणे (10)",
+        "item_3_nav सिम तपासणी (11)",
+        "item_4_nav मालकी हस्तांतरण (14 — the English 'Ownership transfer' is 18, so it sits inside the same cell)",
+        "item_5_nav कुटुंबाचा डेटा (13)",
+        "ui_print प्रिंट",
+        "checklist_ui_reset रीसेट",
+        "ui_copy_puk PUK कॉपी करा (12)"
+      ],
+      "watch": "item_4_nav (14) and item_1_nav (13) are the two longest nav cells. If the five-column row clips, use 'मालकी बदल' (10) for item_4_nav and 'पीयूके' (7) or 'PUK तपासणी' (11) for item_1_nav — both were approved in the earlier pass. No other string needs a short variant."
+    },
+    "theme_keys": "ui_theme ('Dark mode' / 'डार्क मोड') is the visible short label from the minimal YAML; ui_theme_dark and ui_theme_light are the state-dependent aria-labels. They are separate keys on purpose: the visible label does not change, the accessible name does.",
+    "no_policy_claims": "Nothing promises Vi's action. Item 2 bullet 4 ('काढता येत नसेल, तर का ते सांगा आणि दुसरा पर्याय द्या') and item 4 lead ('शक्य असेल तर आजच सुरू करा') leave the refusal path open, and item 5 lead keeps 'असे समजले' so the sharing claim stays the customer's understanding, not a Vi statement — matching 'I understand' in the English.",
+    "punctuation": "The minimal English dropped em dashes; the Marathi follows with colons and commas, except item_2_bullet_2, where one dash separates 'permanent' from the 'not just this phone' qualifier because a comma chain there reads heavy. Marathi strings use no curly quotes.",
+    "dropped_from_old_file": [
+      "meta_description → page_description (renamed, new text)",
+      "og_site_name, og_title, og_description, og_image_alt, twitter_title, twitter_description, twitter_image_alt — the minimal page has only page_title + page_description",
+      "store_pill ('At the store') — not in the minimal top bar",
+      "nav_aria_label — the minimal jump index has no nav label string",
+      "nav_2_short, nav_4_short, nav_5_short, copy_puk_short — the minimal labels are already two words",
+      "puk_digits_aria ('PUK 2 7 1 1 8 7 5 3') → item_1_puk_digits ('2711 8753')",
+      "puk_note → replaced by item_1_caution (different sentence, different job)",
+      "req1_detail_heading, req1_detail_body, req2_detail_heading, req2_detail_body, req3_detail_heading, req3_detail_body, req4_detail_heading, req4_detail_body, req5_detail_heading, req5_detail_body — all 'why/outcome' columns were cut",
+      "req1_needs_heading, req2_needs_heading, req3_needs_heading, req4_needs_heading, req5_needs_heading — the column headings went with the columns",
+      "req1_bullet_3, req1_bullet_4 — merged into item_1_bullet_1 / item_1_bullet_2",
+      "req3_bullet_5 — merged into item_3_bullet_2 ('open service request')",
+      "req5_bullet_5 — merged into item_5_bullet_4",
+      "store_aria_label — not in the minimal store strip",
+      "_emphasis, _emphasis_mr — the minimal page has no bold runs"
+    ],
+    "renamed": {
+      "page_title": "page_title",
+      "meta_description": "page_description",
+      "print_button": "ui_print",
+      "theme_toggle_to_dark": "ui_theme_dark",
+      "theme_toggle_to_light": "ui_theme_light",
+      "hero_note_verify": "hero_meta_1",
+      "hero_note_time": "hero_meta_2",
+      "hero_headline_line1 + hero_headline_em + hero_headline_accent": "hero_headline",
+      "nav_1..nav_5": "item_1_nav..item_5_nav",
+      "req1_* / req2_* / req3_* / req4_* / req5_*": "item_1_* / item_2_* / item_3_* / item_4_* / item_5_*",
+      "puk_label": "item_1_puk_label",
+      "puk_digits_aria": "item_1_puk_digits",
+      "puk_note": "item_1_caution",
+      "copy_puk_button": "item_1_ui_copy",
+      "copied_label": "ui_copied",
+      "checklist_sub": "checklist_note",
+      "reset_button": "checklist_ui_reset",
+      "check_1..check_5": "checklist_item_1..checklist_item_5",
+      "field_handled_by / field_date / field_reference": "store_field_1..store_field_3",
+      "footer_note": "footer_line"
+    },
+    "new_keys": [
+      "brand_name",
+      "ui_theme",
+      "footer_url",
+      "lang_label",
+      "lang_en",
+      "lang_mr",
+      "ui_lang_switch",
+      "ui_copy_puk"
+    ],
+    "duplicate_value_note": "item_1_ui_copy and ui_copy_puk carry the same string ('Copy PUK' / 'PUK कॉपी करा') because both were requested. Point them at one shown string, or drop one, when wiring the toggle.",
+    "fonts": "Same as the earlier note: Inter is Latin-only, so add assets/fonts/noto-devanagari.woff2 (already in the repo) as a fallback; drop the 0.13em letter-spacing on kickers/labels when lang=mr, and let the hero line render in the sans since there is no italic Devanagari.",
+    "validation": "Parsed with python3 -m json.tool. Every en value was checked character-for-character against the YAML block in research/minimal-copy.md, and the key set was checked to equal the YAML keys plus exactly the requested UI keys."
+  },
+  "print_notes": {
+    "en": "Notes for this visit",
+    "mr": "या भेटीच्या नोंदी"
+  }
+}

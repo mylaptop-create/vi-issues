@@ -1,0 +1,517 @@
+{
+  "page_title": {
+    "en": "Vi SIM — five things I need from Vi today",
+    "mr": "Vi सिम — मला Vi कडून आज हव्या पाच गोष्टी"
+  },
+  "meta_description": {
+    "en": "A customer request sheet for a Vi store visit: verify the PUK, remove the SIM and PUK lock permanently, check the SIM for issues, transfer ownership, and set up data borrowing from a family member.",
+    "mr": "Vi स्टोअर भेटीसाठी ग्राहक विनंतीपत्र: PUK तपासणे, सिम व PUK लॉक कायमचा काढणे, सिमची तपासणी, मालकी हक्क हस्तांतरण, आणि कुटुंबातील सदस्याकडून डेटा उधारी."
+  },
+  "og_site_name": {
+    "en": "Vi Issue Sheet",
+    "mr": "Vi सिम विनंतीपत्र"
+  },
+  "og_title": {
+    "en": "Vi SIM — five things I need from Vi today",
+    "mr": "Vi सिम — मला Vi कडून आज हव्या पाच गोष्टी"
+  },
+  "og_description": {
+    "en": "Verify the PUK, remove the SIM lock permanently, check the SIM for issues, transfer ownership, and set up family data borrowing. Everything written down, ready for the store.",
+    "mr": "PUK तपासा, सिम लॉक कायमचा काढा, सिम तपासा, मालकी हक्क हस्तांतरण करा, आणि कुटुंबाकडून डेटा उधारी सुरू करा. सगळे लिहून ठेवले आहे, स्टोअरसाठी तयार."
+  },
+  "og_image_alt": {
+    "en": "Vi SIM request sheet — five things I need from Vi today",
+    "mr": "Vi सिम विनंतीपत्र — मला Vi कडून आज हव्या पाच गोष्टी"
+  },
+  "twitter_title": {
+    "en": "Vi SIM — five things I need from Vi today",
+    "mr": "Vi सिम — मला Vi कडून आज हव्या पाच गोष्टी"
+  },
+  "twitter_description": {
+    "en": "Verify the PUK, remove the SIM lock permanently, check the SIM, transfer ownership, and set up family data borrowing.",
+    "mr": "PUK तपासा, सिम लॉक कायमचा काढा, सिम तपासा, मालकी हक्क हस्तांतरण करा, आणि कुटुंबाकडून डेटा उधारी सुरू करा."
+  },
+  "twitter_image_alt": {
+    "en": "Vi SIM request sheet",
+    "mr": "Vi सिम विनंतीपत्र"
+  },
+
+  "skip_link": {
+    "en": "Skip to the requests",
+    "mr": "थेट विनंत्यांकडे जा"
+  },
+  "brand_label": {
+    "en": "SIM request sheet",
+    "mr": "सिम विनंतीपत्र"
+  },
+  "store_pill": {
+    "en": "At the store",
+    "mr": "स्टोअरमध्ये"
+  },
+  "print_button": {
+    "en": "Print",
+    "mr": "प्रिंट"
+  },
+  "theme_toggle_to_dark": {
+    "en": "Switch to dark mode",
+    "mr": "डार्क मोड करा"
+  },
+  "theme_toggle_to_light": {
+    "en": "Switch to light mode",
+    "mr": "लाइट मोड करा"
+  },
+
+  "hero_eyebrow": {
+    "en": "Customer request · Vi Store visit",
+    "mr": "ग्राहक विनंती · Vi स्टोअर भेट"
+  },
+  "hero_headline_line1": {
+    "en": "Five things I need",
+    "mr": "मला Vi कडून"
+  },
+  "hero_headline_em": {
+    "en": "from Vi ",
+    "mr": "पाच गोष्टी "
+  },
+  "hero_headline_accent": {
+    "en": "today.",
+    "mr": "आज हव्या."
+  },
+  "hero_lede": {
+    "en": "I’m here about my SIM. Instead of explaining the same story at every counter, everything I need is written down on this page. Please work through it with me — in any order you prefer.",
+    "mr": "ही विनंती माझ्या सिमबद्दल आहे. प्रत्येक काउंटरवर तीच कहाणी पुन्हा सांगण्यापेक्षा, मला काय हवे आहे ते या पानावर लिहून ठेवले आहे. कृपया माझ्यासोबत हे एकामागून एक पाहून घ्या — क्रम तुमच्या सोयीचा असो."
+  },
+  "hero_note_verify": {
+    "en": "Please verify before you change anything",
+    "mr": "काहीही बदलण्यापूर्वी कृपया खात्री करा"
+  },
+  "hero_note_time": {
+    "en": "About 10 minutes at the counter",
+    "mr": "काउंटरवर साधारण 10 मिनिटे"
+  },
+
+  "nav_aria_label": {
+    "en": "Jump to a request",
+    "mr": "विनंतीकडे थेट जा"
+  },
+  "nav_1": {
+    "en": "PUK verification",
+    "mr": "पीयूके तपासणी"
+  },
+  "nav_2": {
+    "en": "Remove SIM & PUK lock",
+    "mr": "सिम व PUK लॉक काढणे"
+  },
+  "nav_2_short": {
+    "en": "Remove lock",
+    "mr": "लॉक काढणे"
+  },
+  "nav_3": {
+    "en": "SIM health check",
+    "mr": "सिम तपासणी"
+  },
+  "nav_4": {
+    "en": "Ownership transfer",
+    "mr": "मालकी हक्क हस्तांतरण"
+  },
+  "nav_4_short": {
+    "en": "Transfer",
+    "mr": "मालकी बदल"
+  },
+  "nav_5": {
+    "en": "Family data borrowing",
+    "mr": "कुटुंबाकडून डेटा"
+  },
+  "nav_5_short": {
+    "en": "Borrow data",
+    "mr": "डेटा उधारी"
+  },
+
+  "req1_kicker": {
+    "en": "The code I was given",
+    "mr": "मला दिलेला कोड"
+  },
+  "req1_title": {
+    "en": "Is this PUK actually correct for my SIM?",
+    "mr": "हा PUK माझ्या सिमसाठी खरंच बरोबर आहे का?"
+  },
+  "req1_lead": {
+    "en": "A Vi executive member shared the PUK 27118753 with me. I have not used it yet — I would like it verified against this SIM’s records first, because a wrong PUK entry can permanently block the SIM.",
+    "mr": "Vi च्या स्टोअरमधील एका कर्मचाऱ्याने मला PUK 27118753 दिला. तो अजून वापरला गेलेला नाही — आधी या सिमच्या रेकॉर्डशी जुळतो का ते तपासून घ्यायचे आहे, कारण चुकीचा PUK टाकला तर सिम कायमची बंद होऊ शकते."
+  },
+  "puk_label": {
+    "en": "PUK given to me",
+    "mr": "मला दिलेला PUK"
+  },
+  "puk_digits_aria": {
+    "en": "PUK 2 7 1 1 8 7 5 3",
+    "mr": "PUK 2 7 1 1 8 7 5 3"
+  },
+  "puk_note": {
+    "en": "Do not enter this until it is confirmed for this SIM.",
+    "mr": "हा PUK या सिमसाठी नक्की असल्याची खात्री होईपर्यंत टाकू नका."
+  },
+  "copy_puk_button": {
+    "en": "Copy PUK",
+    "mr": "PUK कॉपी करा"
+  },
+  "copy_puk_short": {
+    "en": "Copy",
+    "mr": "कॉपी"
+  },
+  "copied_label": {
+    "en": "Copied",
+    "mr": "कॉपी झाले"
+  },
+  "req1_detail_heading": {
+    "en": "Why I’m asking",
+    "mr": "यामागचे कारण"
+  },
+  "req1_detail_body": {
+    "en": "A PUK is the last-resort unlock for the SIM. It only works a limited number of times; too many wrong attempts can bar the SIM and force a replacement. So before we try it, I’d like it confirmed from your system — not from memory.",
+    "mr": "PUK हा सिम उघडण्याचा शेवटचा उपाय आहे. तो मर्यादित वेळाच वापरता येतो; जास्त चुकीचे प्रयत्न केल्यास सिम बंद होऊन नवीन सिम घ्यावी लागते. म्हणून तो वापरण्यापूर्वी तुमच्या सिस्टीममधून खात्री करून घ्यायची आहे — लक्षातून नाही."
+  },
+  "req1_needs_heading": {
+    "en": "What I need from you",
+    "mr": "तुमच्याकडून मला काय हवे"
+  },
+  "req1_bullet_1": {
+    "en": "Check 27118753 against this SIM’s record and tell me whether it is the correct PUK.",
+    "mr": "27118753 हा PUK या सिमच्या रेकॉर्डशी जुळतो का ते तपासा, आणि हाच बरोबर PUK आहे का ते सांगा."
+  },
+  "req1_bullet_2": {
+    "en": "If it is different, read out the correct PUK and the current PIN.",
+    "mr": "वेगळा असेल तर बरोबर PUK आणि सध्याचा PIN सांगा."
+  },
+  "req1_bullet_3": {
+    "en": "Tell me how many PUK attempts are left before we use it.",
+    "mr": "वापरण्यापूर्वी PUK चे किती प्रयत्न शिल्लक आहेत ते सांगा."
+  },
+  "req1_bullet_4": {
+    "en": "Please do not attempt the PUK until it is verified.",
+    "mr": "तपासणी होईपर्यंत कृपया PUK चा प्रयत्न करू नका."
+  },
+
+  "req2_kicker": {
+    "en": "What I want changed",
+    "mr": "मला काय बदलून हवे"
+  },
+  "req2_title": {
+    "en": "Remove the SIM lock and PUK lock — permanently.",
+    "mr": "सिम लॉक आणि PUK लॉक कायमचे काढून टाका."
+  },
+  "req2_lead": {
+    "en": "I want the SIM to stop asking for a PIN or PUK altogether — after a restart, after re-inserting the SIM, and if I move it to another phone. Not just bypassed for today’s session. The lock should be removed on the SIM itself.",
+    "mr": "सिम रीस्टार्ट केल्यावर, सिम काढून पुन्हा घातल्यावर, आणि दुसऱ्या मोबाईलमध्ये टाकल्यावर — कुठेही PIN किंवा PUK मागू नये. फक्त आजच्या वेळेसाठी बाजूला सारलेले नको. लॉक सिमवरूनच काढला जावा."
+  },
+  "req2_detail_heading": {
+    "en": "What “permanently” means to me",
+    "mr": "“कायमचे” म्हणजे माझ्यासाठी काय"
+  },
+  "req2_detail_body": {
+    "en": "Right now the SIM can ask for a code at the worst moment, and the PUK is my only way back in. I’d like that lock switched off at the source, so there is nothing left to forget or mistype later.",
+    "mr": "आत्ता सिम अगदी चुकीच्या क्षणी कोड मागू शकते, आणि परत आत जायचा एकमेव मार्ग म्हणजे PUK. हा लॉक मुळापासून बंद व्हावा, म्हणजे पुढे विसरायचे किंवा चुकीचे टाइप करायचे काही उरणार नाही."
+  },
+  "req2_needs_heading": {
+    "en": "What I need from you",
+    "mr": "तुमच्याकडून मला काय हवे"
+  },
+  "req2_bullet_1": {
+    "en": "Disable the PIN lock and the PUK lock on this SIM.",
+    "mr": "या सिमवरील PIN लॉक आणि PUK लॉक बंद करा."
+  },
+  "req2_bullet_2": {
+    "en": "Confirm the change is permanent — not just for this phone or this session.",
+    "mr": "हा बदल कायमचा आहे — फक्त या फोनसाठी किंवा आजच्या वेळेसाठी नाही, याची खात्री द्या."
+  },
+  "req2_bullet_3": {
+    "en": "Test it: restart the phone and confirm no code is requested.",
+    "mr": "ते तपासून दाखवा: फोन रीस्टार्ट करा आणि कोड मागत नाही याची खात्री द्या."
+  },
+  "req2_bullet_4": {
+    "en": "If Vi cannot remove it, explain exactly why and what the alternative is.",
+    "mr": "Vi हे काढू शकत नसेल, तर नक्की का आणि दुसरा पर्याय काय ते सांगा."
+  },
+
+  "req3_kicker": {
+    "en": "Before anything changes",
+    "mr": "काहीही बदलण्यापूर्वी"
+  },
+  "req3_title": {
+    "en": "Does this SIM have any issues on record?",
+    "mr": "या सिमच्या रेकॉर्डवर काही अडचण आहे का?"
+  },
+  "req3_lead": {
+    "en": "I’d like the number checked end to end. If something is wrong — a block, a pending request, a provisioning problem — I’d rather find it now than after we’ve made changes.",
+    "mr": "हा नंबर सुरुवातीपासून शेवटपर्यंत तपासून घ्यायचा आहे. काही बिनसले असेल — ब्लॉक, प्रलंबित विनंती, सेवा सुरू होण्यात अडचण — तर बदल केल्यानंतर नाही, आत्ताच कळलेले बरे."
+  },
+  "req3_detail_heading": {
+    "en": "Please check, not assume",
+    "mr": "अंदाज नको, तपासून सांगा"
+  },
+  "req3_detail_body": {
+    "en": "Look at the SIM’s live status in your system and tell me what you see. If everything is clean, say so plainly. If not, note it down so we can fix it in the same visit.",
+    "mr": "तुमच्या सिस्टीममध्ये सिमची सध्याची स्थिती पाहा आणि काय दिसते ते सांगा. सगळे ठीक असेल तर स्पष्ट सांगा. नसेल तर लिहून घ्या, म्हणजे याच भेटीत ते सोडवता येईल."
+  },
+  "req3_needs_heading": {
+    "en": "What I need from you",
+    "mr": "तुमच्याकडून मला काय हवे"
+  },
+  "req3_bullet_1": {
+    "en": "Activation and status — is the SIM active, and is this the number I think it is?",
+    "mr": "सक्रियता आणि स्थिती — सिम सक्रिय आहे का, आणि हाच नंबर मला वाटतो तोच आहे का?"
+  },
+  "req3_bullet_2": {
+    "en": "Plan and validity — current plan, expiry, and any pending renewal or payment.",
+    "mr": "प्लॅन आणि वैधता — सध्याचा प्लॅन, मुदत संपण्याची तारीख, आणि नूतनीकरण किंवा पेमेंट प्रलंबित आहे का."
+  },
+  "req3_bullet_3": {
+    "en": "Bars and blocks — any outgoing or incoming bar, complaint, fraud flag, or lock on the number.",
+    "mr": "बार आणि ब्लॉक — नंबरवर आउटगोइंग किंवा इनकमिंग बार, तक्रार, फ्रॉड फ्लॅग किंवा लॉक आहे का."
+  },
+  "req3_bullet_4": {
+    "en": "Services — data, SMS, calls, and 4G/5G provisioning all enabled.",
+    "mr": "सेवा — डेटा, SMS, कॉल आणि 4G/5G सर्व सुरू आहेत का."
+  },
+  "req3_bullet_5": {
+    "en": "Any pending service request already open on this number.",
+    "mr": "या नंबरवर प्रलंबित सेवा विनंती आधीच खुली आहे का."
+  },
+
+  "req4_kicker": {
+    "en": "A process question",
+    "mr": "प्रक्रियेबद्दल प्रश्न"
+  },
+  "req4_title": {
+    "en": "How do I transfer this SIM’s ownership to my name?",
+    "mr": "या सिमचे मालकी हक्क हस्तांतरण माझ्या नावावर कसे करायचे?"
+  },
+  "req4_lead": {
+    "en": "The SIM is not registered in my name, and I want it to be. Please walk me through the full process and, if this store can start it, begin it today.",
+    "mr": "ही सिम माझ्या नावावर नाही, आणि ती माझ्या नावावर करायची आहे. कृपया पूर्ण प्रक्रिया समजावून सांगा, आणि हे स्टोअर सुरुवात करू शकत असेल तर आजच सुरू करा."
+  },
+  "req4_detail_heading": {
+    "en": "The outcome I want",
+    "mr": "मला हवा असलेला परिणाम"
+  },
+  "req4_detail_body": {
+    "en": "The number registered to me, with the same plan and balance, and a reference I can follow up on. If it can’t be completed today, I want to know the exact next step.",
+    "mr": "नंबर माझ्या नावावर, तोच प्लॅन आणि तीच शिल्लक, आणि पुढे विचारता येईल असा रेफरन्स. आज पूर्ण होऊ शकत नसेल, तर पुढचे नक्की पाऊल काय ते सांगा."
+  },
+  "req4_needs_heading": {
+    "en": "What I need to know",
+    "mr": "मला जाणून घ्यायचे आहे"
+  },
+  "req4_bullet_1": {
+    "en": "Which documents are needed from me and from the current owner?",
+    "mr": "माझ्याकडून आणि सध्याच्या मालकाकडून कोणती कागदपत्रे लागतील?"
+  },
+  "req4_bullet_2": {
+    "en": "Is a consent or transfer form required, and who signs it?",
+    "mr": "संमती किंवा हस्तांतरण फॉर्म लागतो का, आणि त्यावर कोण सही करते?"
+  },
+  "req4_bullet_3": {
+    "en": "Can it be done in this store, or only through the Vi app, email, or a flagship store?",
+    "mr": "हे या स्टोअरमध्ये होऊ शकते का, की फक्त Vi app, ईमेल किंवा मोठ्या स्टोअरमधून?"
+  },
+  "req4_bullet_4": {
+    "en": "How long does it take, and what does it cost?",
+    "mr": "किती वेळ लागेल, आणि खर्च किती?"
+  },
+  "req4_bullet_5": {
+    "en": "Will the number, plan, and balance stay the same?",
+    "mr": "नंबर, प्लॅन आणि शिल्लक तसेच राहतील का?"
+  },
+  "req4_bullet_6": {
+    "en": "What proof or reference number do I get when it is submitted?",
+    "mr": "अर्ज दिल्यावर पुरावा किंवा रेफरन्स क्रमांक काय मिळेल?"
+  },
+
+  "req5_kicker": {
+    "en": "A newer Vi feature",
+    "mr": "Vi ची नवीन सुविधा"
+  },
+  "req5_title": {
+    "en": "How do I borrow data from a family member?",
+    "mr": "कुटुंबातील सदस्याकडून डेटा कसा घ्यायचा?"
+  },
+  "req5_lead": {
+    "en": "I understand Vi now lets family members share or borrow data from one another. I’d like to set this up with a family member’s Vi number — please explain the steps and help me activate it before I leave.",
+    "mr": "Vi आता कुटुंबातील सदस्यांना एकमेकांशी डेटा शेअर किंवा उधार घेण्याची सोय देते, असे समजले. कुटुंबातील सदस्याच्या Vi नंबरसोबत हे सुरू करायचे आहे — कृपया पायऱ्या सांगा आणि निघण्यापूर्वी ते सुरू करून द्या."
+  },
+  "req5_detail_heading": {
+    "en": "What I want working",
+    "mr": "मला काय चालू हवे"
+  },
+  "req5_detail_body": {
+    "en": "My number using data from a family member’s plan when mine runs out, with clear limits and no surprise charges. I’d like to see it active — not just hear how it works.",
+    "mr": "माझा डेटा संपल्यावर माझा नंबर कुटुंबातील सदस्याच्या प्लॅनमधून डेटा वापरू शकेल — ठरलेल्या मर्यादेत, अनपेक्षित शुल्क न देता. फक्त कसे चालते ते ऐकायचे नाही; ते चालू असलेले पाहायचे आहे."
+  },
+  "req5_needs_heading": {
+    "en": "What I need to know",
+    "mr": "मला जाणून घ्यायचे आहे"
+  },
+  "req5_bullet_1": {
+    "en": "The exact steps, and where in the Vi app this feature sits.",
+    "mr": "नेमक्या पायऱ्या, आणि Vi app मध्ये ही सुविधा कुठे आहे."
+  },
+  "req5_bullet_2": {
+    "en": "Who must approve it — me, the family member, or both of us?",
+    "mr": "याला मंजुरी कोण देते — मी, कुटुंबातील सदस्य, की आम्ही दोघे?"
+  },
+  "req5_bullet_3": {
+    "en": "How much data can be borrowed, and for how long?",
+    "mr": "किती डेटा उधार घेता येतो, आणि किती काळासाठी?"
+  },
+  "req5_bullet_4": {
+    "en": "Does it work on prepaid and postpaid, and are there any charges?",
+    "mr": "प्रीपेड आणि पोस्टपेड दोन्हीवर चालते का, आणि काही शुल्क आहे का?"
+  },
+  "req5_bullet_5": {
+    "en": "Set it up with my family member’s number and confirm it is active.",
+    "mr": "कुटुंबातील सदस्याच्या नंबरसोबत ते सुरू करा आणि ते चालू आहे याची खात्री द्या."
+  },
+
+  "checklist_title": {
+    "en": "Before I leave the store",
+    "mr": "स्टोअरमधून निघण्यापूर्वी"
+  },
+  "checklist_sub": {
+    "en": "Tick these off together, so nothing is left half-done.",
+    "mr": "हे सोबत टिक करू, म्हणजे काही अर्धवट राहणार नाही."
+  },
+  "reset_button": {
+    "en": "Reset",
+    "mr": "रीसेट"
+  },
+  "check_1": {
+    "en": "PUK verified, and the SIM and PUK lock removed permanently.",
+    "mr": "PUK तपासला, आणि सिम व PUK लॉक कायमचा काढला."
+  },
+  "check_2": {
+    "en": "SIM health check done — anything found has been noted or fixed.",
+    "mr": "सिम तपासणी झाली — जे आढळले ते नोंदवले किंवा सोडवले."
+  },
+  "check_3": {
+    "en": "Ownership transfer started, with documents and next step confirmed.",
+    "mr": "मालकी हक्क हस्तांतरण सुरू — कागदपत्रे आणि पुढचे पाऊल ठरले."
+  },
+  "check_4": {
+    "en": "Family data borrowing set up and shown as active.",
+    "mr": "कुटुंबाकडून डेटा उधारी सुरू झाली आणि चालू असल्याचे दिसले."
+  },
+  "check_5": {
+    "en": "I have a reference number for today’s visit.",
+    "mr": "आजच्या भेटीचा रेफरन्स क्रमांक माझ्याकडे आहे."
+  },
+
+  "store_aria_label": {
+    "en": "For store use",
+    "mr": "स्टोअरच्या वापरासाठी"
+  },
+  "field_handled_by": {
+    "en": "Handled by",
+    "mr": "यांनी हाताळले"
+  },
+  "field_date": {
+    "en": "Date",
+    "mr": "दिनांक"
+  },
+  "field_reference": {
+    "en": "Reference no.",
+    "mr": "रेफरन्स क्रमांक"
+  },
+
+  "footer_note": {
+    "en": "Prepared so this visit takes one conversation, not five.",
+    "mr": "ही भेट पाच नाही, एकाच संभाषणात होईल म्हणून हे सगळे लिहून ठेवले आहे."
+  },
+
+  "_notes": {
+    "language": "Marathi (मराठी), Devanagari script, Maharashtra telecom usage. Register: plain, polite, spoken-store Marathi (आपण-form to the executive, no bureaucratic words like 'अर्ज सादर करणे' where plainer words work).",
+    "kept_in_latin": [
+      "Vi — brand; never transliterated",
+      "PUK — kept in Latin in body copy because the executive reads it off the PUK slip; the spoken Devanagari form पीयूके is used in nav_1 and is an acceptable swap anywhere in the body",
+      "PIN — Latin, as printed on the SIM/phone",
+      "SMS — Latin",
+      "4G/5G — Latin",
+      "app — Latin in 'Vi app' (req4_bullet_3, req5_bullet_1); 'मोबाईल ॲप' also works if a purely Devanagari pass is wanted",
+      "SIM — written सिम in Marathi copy (standard Maharashtra usage), SIM only appears inside PUK/SIM lock labels in English",
+      "Digits stay digits: 27118753, 2711 · 8753, 10 (minutes), 4G/5G, 01–05"
+    ],
+    "converted_to_marathi": [
+      "reference number → रेफरन्स क्रमांक / रेफरन्स",
+      "ownership transfer → मालकी हक्क हस्तांतरण",
+      "borrow data from a family member → कुटुंबातील सदस्याकडून डेटा घेणे / डेटा उधारी",
+      "bars → बार; provisioning → सेवा सुरू होणे; flagship store → मोठे स्टोअर",
+      "prepaid/postpaid → प्रीपेड / पोस्टपेड",
+      "consent form → संमती फॉर्म"
+    ],
+    "short_labels": {
+      "why": "The five nav cells are narrow (5 columns on desktop, 2 on mobile), and buttons must stay on one line.",
+      "use_these": [
+        "nav_1 — पीयूके तपासणी (fits as-is, no short key needed)",
+        "nav_3 — सिम तपासणी (fits as-is, no short key needed)",
+        "nav_2_short — लॉक काढणे (main label is 17 chars, too long for the cell)",
+        "nav_4_short — मालकी बदल (main label मालकी हक्क हस्तांतरण is 19 chars)",
+        "nav_5_short — डेटा उधारी (main label is 15 chars)",
+        "copy_puk_short — कॉपी, if the PUK card is tight next to the digits"
+      ],
+      "fits_without_shortening": ["print_button प्रिंट", "reset_button रीसेट", "copied_label कॉपी झाले", "theme toggles डार्क मोड करा / लाइट मोड करा"]
+    },
+    "headline_slots": "The h1 is built from three slots in the template: hero_headline_line1 + <br> + <em>hero_headline_em</em> + <span class=\"accent\">hero_headline_accent</span>. Marathi word order puts the verb last, so the mr values render as 'मला Vi कडून / पाच गोष्टी आज हव्या.' — line 1 and the italic/accent split are preserved, the exact English clause boundaries are not (they cannot be in Marathi). Like the English, the mr em value ends in a space (\"पाच गोष्टी \") because the accent span follows it directly — do not trim it, or 'पाच गोष्टी' will collide with 'आज हव्या.'",
+    "emphasis": "Bold runs are listed in _emphasis (en fragments) and _emphasis_mr (the matching mr fragments, same index order). Both en and mr strings themselves are plain text, verbatim from the page, so a toggle can use textContent and re-apply <strong> by string match. Bold is only decoration — nothing is lost if it is skipped.",
+    "intent_safety": "Every one of the five asks is phrased as a question or a request to the executive ('तपासा', 'सांगा', 'खात्री द्या', '…आहे का?'). Nothing promises that Vi will do, approve, or complete anything; req2_bullet_4 and req4_detail_body explicitly leave room for refusal or a later step.",
+    "fonts": "The page's --sans (Inter) is Latin-only, so Devanagari needs the face already staged in the repo: assets/fonts/noto-devanagari.woff2 ('Noto Sans Devanagari', weight 400-700, Devanagari subset, contains म ळ ज्ञ). Add it as a fallback after Inter (font-family:var(--sans) already lists system fonts, which cover Marathi on Android/macOS but not on every Windows box). The h1 em uses Instrument Serif italic, which has no Devanagari — either let the headline em fall back to Noto Sans Devanagari (fine, the italic will not apply) or set the mr headline em in the sans. Kickers/labels are text-transform:uppercase, which is a no-op on Devanagari, and the 0.13-0.15em letter-spacing will look loose — reduce to ~0.02em when lang=mr. Body size is fine; Devanagari needs slightly more line-height (1.65 -> 1.7 is enough).",
+    "not_translated": [
+      "The footer link text viissue.aicorelab.in is a URL — leave as-is in both languages.",
+      "Section numbers 01–05 and the PUK digits 2711 · 8753 are numerals — identical in both languages.",
+      "meta og:url, canonical, and og:image paths are not copy."
+    ],
+    "validation": "Parsed with python3 -m json.tool; every _emphasis / _emphasis_mr fragment was checked to exist as a substring of its source string."
+  },
+
+  "_emphasis": {
+    "req1_lead": ["27118753", "not"],
+    "req1_bullet_1": ["27118753"],
+    "req2_bullet_1": ["PIN lock", "PUK lock"],
+    "req3_bullet_1": ["Activation and status"],
+    "req3_bullet_2": ["Plan and validity"],
+    "req3_bullet_3": ["Bars and blocks"],
+    "req3_bullet_4": ["Services"],
+    "req3_bullet_5": ["pending service request"],
+    "req4_bullet_1": ["documents"],
+    "req4_bullet_2": ["consent or transfer form"],
+    "req4_bullet_3": ["in this store"],
+    "req4_bullet_4": ["cost"],
+    "req4_bullet_5": ["number, plan, and balance"],
+    "req4_bullet_6": ["proof or reference number"],
+    "req5_bullet_1": ["exact steps"],
+    "req5_bullet_2": ["approve"],
+    "req5_bullet_3": ["for how long"],
+    "req5_bullet_4": ["prepaid and postpaid"],
+    "req5_bullet_5": ["confirm it is active"]
+  },
+
+  "_emphasis_mr": {
+    "req1_lead": ["27118753", "नाही"],
+    "req1_bullet_1": ["27118753"],
+    "req2_bullet_1": ["PIN लॉक", "PUK लॉक"],
+    "req3_bullet_1": ["सक्रियता आणि स्थिती"],
+    "req3_bullet_2": ["प्लॅन आणि वैधता"],
+    "req3_bullet_3": ["बार आणि ब्लॉक"],
+    "req3_bullet_4": ["सेवा"],
+    "req3_bullet_5": ["प्रलंबित सेवा विनंती"],
+    "req4_bullet_1": ["कागदपत्रे"],
+    "req4_bullet_2": ["संमती किंवा हस्तांतरण फॉर्म"],
+    "req4_bullet_3": ["या स्टोअरमध्ये"],
+    "req4_bullet_4": ["खर्च"],
+    "req4_bullet_5": ["नंबर, प्लॅन आणि शिल्लक"],
+    "req4_bullet_6": ["पुरावा किंवा रेफरन्स क्रमांक"],
+    "req5_bullet_1": ["नेमक्या पायऱ्या"],
+    "req5_bullet_2": ["मंजुरी"],
+    "req5_bullet_3": ["किती काळासाठी"],
+    "req5_bullet_4": ["प्रीपेड आणि पोस्टपेड"],
+    "req5_bullet_5": ["ते चालू आहे"]
+  }
+}

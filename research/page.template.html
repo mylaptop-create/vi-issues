@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-IN" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{page_title}}</title>
+<meta name="description" content="{{page_description}}" id="description">
+<link rel="canonical" href="https://viissue.aicorelab.in/">
+<meta name="theme-color" content="#ffffff" id="theme-color">
+<meta name="color-scheme" content="light dark">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vi SIM request sheet">
+<meta property="og:title" content="{{page_title}}" id="og-title">
+<meta property="og:description" content="{{page_description}}" id="og-description">
+<meta property="og:url" content="https://viissue.aicorelab.in/">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://viissue.aicorelab.in/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{hero_headline}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{page_title}}" id="tw-title">
+<meta name="twitter:description" content="{{page_description}}" id="tw-description">
+<meta name="twitter:image" content="https://viissue.aicorelab.in/og-card.png">
+<meta name="twitter:image:alt" content="{{hero_headline}}">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="preload" href="/assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+
+<script>
+  // Theme and language before first paint. Light is the default.
+  (function () {
+    try {
+      var q = new URLSearchParams(location.search);
+      var theme = q.get('theme') || localStorage.getItem('vi-theme');
+      if (theme === 'dark') document.documentElement.classList.add('dark');
+      var lang = q.get('lang') || localStorage.getItem('vi-lang');
+      lang = lang === 'mr' ? 'mr' : 'en';
+      document.documentElement.lang = lang === 'mr' ? 'mr' : 'en-IN';
+      document.documentElement.setAttribute('data-lang', lang);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#requests" data-i18n="skip_link">{{skip_link}}</a>
+
+<header class="appbar">
+  <div class="appbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">Vi</span>
+      <span class="brand-label" data-i18n="brand_label">{{brand_label}}</span>
+    </div>
+    <div class="actions">
+      <div class="seg" role="group" aria-label="{{ui_lang_switch}}" data-i18n-aria="ui_lang_switch">
+        <button type="button" data-set-lang="en" aria-pressed="true" data-i18n="lang_en">{{lang_en}}</button>
+        <button type="button" data-set-lang="mr" aria-pressed="false" data-i18n="lang_mr">{{lang_mr}}</button>
+      </div>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="{{ui_theme_dark}}" data-i18n-aria="ui_theme_dark">
+        <svg class="ic-moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M17.5 12.5A7.5 7.5 0 0 1 7.5 2.5a7.5 7.5 0 1 0 10 10Z" stroke-linecap="round"/></svg>
+        <svg class="ic-sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="3.5"/><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M16 4l-1.4 1.4M5.4 14.6L4 16" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-primary" id="print-button" type="button">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M5.5 7V3.5h9V7M5.5 13.5h-2a1.5 1.5 0 0 1-1.5-1.5V8.5A1.5 1.5 0 0 1 3.5 7h13A1.5 1.5 0 0 1 18 8.5v3.5a1.5 1.5 0 0 1-1.5 1.5h-2M5.5 10h9v6.5h-9z" stroke-linecap="round"/></svg>
+        <span class="btn-label" data-i18n="ui_print">{{ui_print}}</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page">
+    <div class="hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero_eyebrow">{{hero_eyebrow}}</span></p>
+      <h1 data-i18n="hero_headline">{{hero_headline}}</h1>
+      <p class="lede" data-i18n="hero_lede">{{hero_lede}}</p>
+      <ul class="meta">
+        <li>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="M10 2.5 12 4l2.5-.3.8 2.4 2 1.6-1 2.3.4 2.5-2.3 1-1.3 2.1-2.2-.9-2.4.7-1.5-2L5 12.2l-2.3-.9.9-2.4-.7-2.5 2.2-1L4.2 4l2.4.3L8 2.5Z" stroke-linecap="round"/><path d="m7.3 10.2 1.9 1.9 3.5-3.6" stroke-linecap="round"/></svg>
+          <span data-i18n="hero_meta_1">{{hero_meta_1}}</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 1.8" stroke-linecap="round"/></svg>
+          <span data-i18n="hero_meta_2">{{hero_meta_2}}</span>
+        </li>
+      </ul>
+    </div>
+
+    <nav class="jump" aria-label="Requests">
+      <a href="#r1"><span class="n">01</span><span data-i18n="item_1_nav">{{item_1_nav}}</span></a>
+      <a href="#r2"><span class="n">02</span><span data-i18n="item_2_nav">{{item_2_nav}}</span></a>
+      <a href="#r3"><span class="n">03</span><span data-i18n="item_3_nav">{{item_3_nav}}</span></a>
+      <a href="#r4"><span class="n">04</span><span data-i18n="item_4_nav">{{item_4_nav}}</span></a>
+      <a href="#r5"><span class="n">05</span><span data-i18n="item_5_nav">{{item_5_nav}}</span></a>
+    </nav>
+
+    <div class="card asks" id="requests">
+      <article class="ask" id="r1">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">01</span>
+          <div>
+            <p class="kicker" data-i18n="item_1_kicker">{{item_1_kicker}}</p>
+            <h2 data-i18n="item_1_title">{{item_1_title}}</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_1_lead">{{item_1_lead}}</p>
+        <div class="puk">
+          <div>
+            <span class="puk-label" data-i18n="item_1_puk_label">{{item_1_puk_label}}</span>
+            <div class="puk-digits" aria-label="2711 8753"><span>2711</span><span class="sep" aria-hidden="true">·</span><span>8753</span></div>
+            <p class="caution" data-i18n="item_1_caution">{{item_1_caution}}</p>
+          </div>
+          <button class="btn btn-outline puk-copy" id="copy-puk" type="button">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" aria-hidden="true"><rect x="7.5" y="7.5" width="9" height="9" rx="1.5"/><path d="M12.5 7.5v-2a1.5 1.5 0 0 0-1.5-1.5h-7A1.5 1.5 0 0 0 2.5 4h2" stroke-linecap="round"/></svg>
+            <span class="puk-copy-label" data-i18n="item_1_ui_copy">{{item_1_ui_copy}}</span>
+          </button>
+        </div>
+        <ul class="bullets">
+          <li data-i18n="item_1_bullet_1">{{item_1_bullet_1}}</li>
+          <li data-i18n="item_1_bullet_2">{{item_1_bullet_2}}</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r2">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">02</span>
+          <div>
+            <p class="kicker" data-i18n="item_2_kicker">{{item_2_kicker}}</p>
+            <h2 data-i18n="item_2_title">{{item_2_title}}</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_2_lead">{{item_2_lead}}</p>
+        <ul class="bullets">
+          <li data-i18n="item_2_bullet_1">{{item_2_bullet_1}}</li>
+          <li data-i18n="item_2_bullet_2">{{item_2_bullet_2}}</li>
+          <li data-i18n="item_2_bullet_3">{{item_2_bullet_3}}</li>
+          <li data-i18n="item_2_bullet_4">{{item_2_bullet_4}}</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r3">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">03</span>
+          <div>
+            <p class="kicker" data-i18n="item_3_kicker">{{item_3_kicker}}</p>
+            <h2 data-i18n="item_3_title">{{item_3_title}}</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_3_lead">{{item_3_lead}}</p>
+        <ul class="bullets">
+          <li data-i18n="item_3_bullet_1">{{item_3_bullet_1}}</li>
+          <li data-i18n="item_3_bullet_2">{{item_3_bullet_2}}</li>
+          <li data-i18n="item_3_bullet_3">{{item_3_bullet_3}}</li>
+          <li data-i18n="item_3_bullet_4">{{item_3_bullet_4}}</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r4">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">04</span>
+          <div>
+            <p class="kicker" data-i18n="item_4_kicker">{{item_4_kicker}}</p>
+            <h2 data-i18n="item_4_title">{{item_4_title}}</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_4_lead">{{item_4_lead}}</p>
+        <ul class="bullets">
+          <li data-i18n="item_4_bullet_1">{{item_4_bullet_1}}</li>
+          <li data-i18n="item_4_bullet_2">{{item_4_bullet_2}}</li>
+          <li data-i18n="item_4_bullet_3">{{item_4_bullet_3}}</li>
+          <li data-i18n="item_4_bullet_4">{{item_4_bullet_4}}</li>
+        </ul>
+      </article>
+
+      <article class="ask" id="r5">
+        <div class="ask-head">
+          <span class="ask-num" aria-hidden="true">05</span>
+          <div>
+            <p class="kicker" data-i18n="item_5_kicker">{{item_5_kicker}}</p>
+            <h2 data-i18n="item_5_title">{{item_5_title}}</h2>
+          </div>
+        </div>
+        <p class="lead" data-i18n="item_5_lead">{{item_5_lead}}</p>
+        <ul class="bullets">
+          <li data-i18n="item_5_bullet_1">{{item_5_bullet_1}}</li>
+          <li data-i18n="item_5_bullet_2">{{item_5_bullet_2}}</li>
+          <li data-i18n="item_5_bullet_3">{{item_5_bullet_3}}</li>
+          <li data-i18n="item_5_bullet_4">{{item_5_bullet_4}}</li>
+        </ul>
+      </article>
+    </div>
+
+    <section class="card checklist" aria-labelledby="checklist-title">
+      <div class="checklist-head">
+        <div>
+          <h3 id="checklist-title" data-i18n="checklist_title">{{checklist_title}}</h3>
+          <p class="checklist-note" data-i18n="checklist_note">{{checklist_note}}</p>
+        </div>
+        <button class="reset" id="reset-checks" type="button" data-i18n="checklist_ui_reset">{{checklist_ui_reset}}</button>
+      </div>
+      <div class="checks">
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="1">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_1">{{checklist_item_1}}</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="2">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_2">{{checklist_item_2}}</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="3">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_3">{{checklist_item_3}}</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="4">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_4">{{checklist_item_4}}</span>
+        </label>
+        <label class="check">
+          <span class="checkbox">
+            <input type="checkbox" data-check="5">
+            <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="m3 8.2 3.2 3.2L13 4.8" stroke-width="2" stroke-linecap="round"/></svg></span>
+          </span>
+          <span class="check-text" data-i18n="checklist_item_5">{{checklist_item_5}}</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="store" aria-label="{{store_field_1}} / {{store_field_2}} / {{store_field_3}}">
+      <div class="field">
+        <label data-i18n="store_field_1">{{store_field_1}}</label>
+        <div class="field-line"></div>
+      </div>
+      <div class="field">
+        <label data-i18n="store_field_2">{{store_field_2}}</label>
+        <div class="field-line"></div>
+      </div>
+      <div class="field">
+        <label data-i18n="store_field_3">{{store_field_3}}</label>
+        <div class="field-line"></div>
+      </div>
+    </section>
+
+    <section class="notes" aria-hidden="true">
+      <h4 data-i18n="print_notes">{{print_notes}}</h4>
+      <div class="notes-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot">
+        <span data-i18n="footer_line">{{footer_line}}</span>
+        <a href="https://viissue.aicorelab.in/" data-i18n="footer_url">{{footer_url}}</a>
+      </div>
+    </footer>
+  </div>
+</main>
+
+<script src="/assets/copy.js"></script>
+<script src="/assets/app.js"></script>
+<script defer src="https://umami.aicorelab.in/script.js" data-website-id="b6646ebf-0134-4440-b9d7-693491aaaeb8"></script>
+<script defer src="https://rybbit.aicorelab.in/api/script.js" data-site-id="5"></script>
+</body>
+</html>

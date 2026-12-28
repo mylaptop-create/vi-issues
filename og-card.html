@@ -2,60 +2,226 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<title>Vi request sheet — OG card</title>
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-@font-face{font-family:"Inter";src:url("/media/yash/UbuntuData/t3-ws/Websites/VI-issues/assets/fonts/inter-latin.woff2") format("woff2");font-weight:400 800;font-style:normal}
-@font-face{font-family:"Instrument Serif";src:url("/media/yash/UbuntuData/t3-ws/Websites/VI-issues/assets/fonts/instrument-serif-italic-latin.woff2") format("woff2");font-weight:400;font-style:italic}
-*{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;background:#fafaf9;color:#15171a;font-family:"Inter",sans-serif;position:relative;overflow:hidden}
-body::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(760px 460px at 6% -10%, rgba(216,35,58,.10), transparent 68%),
-  radial-gradient(600px 400px at 104% 8%, rgba(120,130,150,.12), transparent 70%)}
-.frame{position:absolute;inset:26px;border:1px solid rgba(21,23,26,.14);border-radius:18px;padding:38px 44px;display:flex;flex-direction:column}
-.top{display:flex;align-items:center;justify-content:space-between;font-size:14px;letter-spacing:.02em;color:#6a7079}
-.brand{display:flex;align-items:center;gap:11px}
-.mark{width:34px;height:34px;border-radius:50%;background:#15171a;color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
-.brand b{color:#15171a;font-weight:600}
-.slash{color:#b3b8bf}
-.url{border:1px solid rgba(21,23,26,.14);border-radius:999px;padding:6px 13px;font-size:12.5px;color:#5c6370}
-.main{flex:1;display:grid;grid-template-columns:1.42fr .78fr;gap:44px;align-items:center;padding-top:8px}
-h1{font-size:72px;line-height:.99;letter-spacing:-.038em;font-weight:700}
-h1 em{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:78px;letter-spacing:-.015em;margin-top:2px}
-.accent{color:#d8233a}
-.sub{margin-top:22px;max-width:33ch;font-size:17px;line-height:1.55;color:#4c525a}
-.index{border-left:1px solid rgba(21,23,26,.16);padding-left:28px}
-.index .kicker{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#9aa0a8;font-weight:600;margin-bottom:16px}
-.row{display:flex;gap:13px;align-items:baseline;padding:7px 0;font-size:14.5px;line-height:1.3;color:#3f444c}
-.row i{font-family:"Instrument Serif",serif;font-style:italic;color:#d8233a;font-size:14px;flex:none;width:17px}
-.row.hot{color:#15171a;font-weight:600}
-.puk{margin-top:20px;display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(216,35,58,.28);background:rgba(216,35,58,.06);border-radius:10px;padding:10px 14px}
-.puk span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#9aa0a8;font-weight:600}
-.puk strong{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:22px;letter-spacing:.05em;color:#15171a;font-weight:600}
-.bottom{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:#6a7079;padding-top:18px;border-top:1px solid rgba(21,23,26,.12)}
-.bottom b{color:#15171a;font-weight:600}
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    src: url("/assets/fonts/inter-variable.woff2") format("woff2");
+  }
+  html {
+    font-size: 62.5%;
+    background: #fff;
+  }
+  body {
+    width: 1200px;
+    height: 630px;
+    margin: 0;
+    overflow: hidden;
+    background: #fff;
+    color: #0d0d0e;
+    font-family: Inter, sans-serif;
+    font-size: 1.6rem;
+    font-optical-sizing: none;
+    font-feature-settings: "zero" 1, "ss01" 1;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 44px 64px 40px;
+  }
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e6e7e7;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 9999px;
+    background: #d7352d;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding-top: 2px;
+  }
+  .brand span {
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #88898b;
+  }
+  .top .url {
+    font-size: 1.3rem;
+    color: #88898b;
+  }
+  .body {
+    display: grid;
+    grid-template-columns: 1fr 336px;
+    gap: 56px;
+    padding-top: 22px;
+  }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #88898b;
+  }
+  .eyebrow .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: #d7352d;
+  }
+  h1 {
+    margin: 16px 0 0;
+    font-size: 5rem;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.06;
+    max-width: 15ch;
+    font-feature-settings: "dlig", "zero", "ss01", "cv05";
+  }
+  .lede {
+    margin: 14px 0 0;
+    width: 60ch;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #3e3f40;
+  }
+  .reqs {
+    margin-top: 20px;
+    border-top: 1px solid #e6e7e7;
+  }
+  .req {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    height: 34px;
+    border-bottom: 1px solid #e6e7e7;
+    font-size: 1.3rem;
+    color: #0d0d0e;
+  }
+  .req .n {
+    font-family: ui-monospace, "DejaVu Sans Mono", monospace;
+    font-size: 1rem;
+    color: #88898b;
+    width: 20px;
+  }
+  .req .l {
+    font-weight: 500;
+  }
+  .puk {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e6e7e7;
+    border-radius: 8px;
+    background: #f7f8f8;
+    padding: 28px;
+    min-height: 360px;
+  }
+  .puk .label {
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #88898b;
+  }
+  .puk .digits {
+    margin-top: 10px;
+    font-family: ui-monospace, "DejaVu Sans Mono", monospace;
+    font-size: 4.2rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+  .puk .digits .sep {
+    color: #88898b;
+    padding: 0 0.06em;
+  }
+  .puk .caution {
+    margin: 12px 0 0;
+    font-size: 1.2rem;
+    line-height: 1.45;
+    color: #d7352d;
+  }
+  .puk .note {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e1;
+    font-size: 1.2rem;
+    color: #6a6c6d;
+    line-height: 1.55;
+  }
+  .foot {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-top: 16px;
+    border-top: 1px solid #e6e7e7;
+    font-size: 1.2rem;
+    color: #88898b;
+  }
+  .foot .u {
+    font-weight: 500;
+    color: #0d0d0e;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: #b5b6b7;
+    text-underline-offset: 3px;
+  }
 </style>
 </head>
 <body>
-<div class="frame">
   <div class="top">
-    <div class="brand"><span class="mark">Vi</span><span class="slash">/</span><b>SIM request sheet</b></div>
-    <div class="url">viissue.aicorelab.in</div>
+    <div class="brand"><span class="mark">Vi</span><span>SIM request sheet</span></div>
+    <span class="url">viissue.aicorelab.in</span>
   </div>
-  <div class="main">
+
+  <div class="body">
     <div>
-      <h1>Five things I need<em>from Vi <span class="accent">today.</span></em></h1>
-      <p class="sub">One page for the store counter — verify the PUK, remove the SIM lock, check the SIM, transfer ownership, borrow family data.</p>
-      <div class="puk"><span>PUK shared</span><strong>2711 8753</strong></div>
+      <p class="eyebrow"><span class="dot"></span>Customer request · Vi store</p>
+      <h1>Five things I need from Vi today.</h1>
+      <p class="lede">Everything I need is written here, so we do not repeat it at each counter. Take the five in any order.</p>
+      <div class="reqs">
+        <div class="req"><span class="n">01</span><span class="l">PUK check</span></div>
+        <div class="req"><span class="n">02</span><span class="l">Remove locks</span></div>
+        <div class="req"><span class="n">03</span><span class="l">SIM health</span></div>
+        <div class="req"><span class="n">04</span><span class="l">Ownership transfer</span></div>
+        <div class="req"><span class="n">05</span><span class="l">Family data</span></div>
+      </div>
     </div>
-    <div class="index">
-      <div class="kicker">On this sheet</div>
-      <div class="row"><i>01</i>PUK verification</div>
-      <div class="row"><i>02</i>Remove SIM &amp; PUK lock</div>
-      <div class="row"><i>03</i>SIM health check</div>
-      <div class="row"><i>04</i>Ownership transfer</div>
-      <div class="row"><i>05</i>Family data borrowing</div>
+
+    <div>
+      <div class="puk">
+        <div class="label">PUK given to me</div>
+        <div class="digits"><span>2711</span><span class="sep">·</span><span>8753</span></div>
+        <p class="caution">A wrong PUK entry can bar this SIM and force a replacement.</p>
+        <p class="note"><strong>Verify before you change anything.</strong><br>About 10 minutes at the counter.</p>
+      </div>
     </div>
   </div>
-  <div class="bottom"><span>Prepared so this visit takes <b>one conversation</b>, not five.</span><span>Customer request · Vi Store</span></div>
-</div>
+
+  <div class="foot">
+    <span>Five asks, one counter, one conversation.</span>
+    <span class="u">viissue.aicorelab.in</span>
+  </div>
 </body>
 </html>
