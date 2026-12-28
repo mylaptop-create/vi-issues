@@ -119,6 +119,8 @@
     }
   }
 
+  applyLang(lang, false);
+
   /* checklist — remembered on this device only */
   var checksKey = "vi-checks";
   var checks = document.querySelectorAll("[data-check]");
@@ -126,10 +128,19 @@
   function readChecks() {
     try {
       var raw = localStorage.getItem(checksKey);
-      return raw ? JSON.parse(raw) : [];
-    } catch (e) {
-      return [];
-    }
+      if (!raw) return [];
+      var parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) return parsed.map(String);
+      // tolerate the shapes an older build may have written
+      if (parsed && typeof parsed === "object") {
+        return Object.keys(parsed).filter(function (key) {
+          return parsed[key];
+        });
+      }
+      if (typeof parsed === "string") return parsed.split(",");
+      if (typeof parsed === "number") return [String(parsed)];
+    } catch (e) {}
+    return [];
   }
 
   function saveChecks() {
@@ -144,7 +155,11 @@
 
   var saved = readChecks();
   for (var c = 0; c < checks.length; c++) {
-    checks[c].checked = saved.indexOf(checks[c].getAttribute("data-check")) !== -1;
+    try {
+      checks[c].checked = saved.indexOf(checks[c].getAttribute("data-check")) !== -1;
+    } catch (e) {
+      checks[c].checked = false;
+    }
     checks[c].addEventListener("change", saveChecks);
   }
 
@@ -175,5 +190,4 @@
     });
   }
 
-  applyLang(lang, false);
 })();
